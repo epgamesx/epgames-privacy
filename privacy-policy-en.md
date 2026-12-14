@@ -37,7 +37,7 @@ The Company collects the following items to provide the Service, answer inquirie
 | All Members | Account ID, nickname, advertising identifier (ADID/IDFA), game play records, access logs and times, purchase records, game version, device information (model, OS version, device identifier), country of access |
 | Google sign-in (if linked) | Google account identifier, email address, profile name and photo |
 | Apple sign-in (if linked) | Apple account identifier, email address (or private relay email), name |
-| Purchases | App Store (Google Play, App Store) payment approval information, order number, date and time, amount and currency of payment |
+| Purchases | App Store (Google Play, ONE store, App Store) payment approval information, order number, date and time, amount and currency of payment |
 | Inquiries | Email address, content of the inquiry, attachments, account ID |
 | Events and promotions (only when held) | Name, contact details, email address, delivery address (for physical prizes) |
 | Generated automatically while using the Service | IP address, service usage records, error (crash) logs, ad interaction information, ad consent status (EEA/UK) |
@@ -72,6 +72,8 @@ If the Company wishes to use personal information for other purposes or provide 
 | Google LLC (Firebase Analytics, Firebase Crashlytics, Firebase Remote Config) | Usage statistics, error (crash) reports, remote configuration | Until you delete your Account or the outsourcing contract ends |
 | Google LLC (Google Sign-In, Google Play billing) | Google sign-in, in-app payment processing | Until you delete your Account or the outsourcing contract ends |
 | Google LLC (Google AdMob, User Messaging Platform) | Showing rewarded ads in the Service, measuring ad performance, collecting ad consent | Until you delete your Account or the outsourcing contract ends |
+| Unity Technologies (Unity LevelPlay, Unity Ads, ironSource Ads) | Showing rewarded ads in the Service (when no Google AdMob ad is available, and in the ONE store version), measuring ad performance | Until you delete your Account or the outsourcing contract ends |
+| ONE store Co., Ltd. (ONE store version, Republic of Korea) | ONE store sign-in, in-app payment processing | Until you delete your Account or the outsourcing contract ends |
 | Apple Inc. (when the iOS version is offered) | Apple sign-in, in-app payment processing | Until you delete your Account or the outsourcing contract ends |
 
 (3) The Company may share anonymized usage statistics and app reviews that cannot identify individuals with third parties for statistics, service improvement, advertising and marketing.
@@ -83,6 +85,7 @@ If the Company wishes to use personal information for other purposes or provide 
 | Recipient (contact) | Country | Items | When and how | Purpose | Retention |
 | --- | --- | --- | --- | --- | --- |
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | United States (and other countries where Google operates data centers) | Device information, advertising identifier, usage and crash records, purchase records, account identifier | Continuously while the Service is used, over encrypted networks | As in paragraph (2) | As in paragraph (2) |
+| Unity Technologies<br>(https://unity.com/legal/privacy-policy, privacy@unity3d.com) | United States and other countries where Unity processes data | Device information, advertising identifier, IP address, ad interaction information | When ads are loaded and shown, over encrypted networks | As in paragraph (2) | As in paragraph (2) |
 | Apple Inc. (iOS version)<br>(https://www.apple.com/legal/privacy/contact/) | United States | Account identifier, purchase records | At sign-in and payment, over encrypted networks | As in paragraph (2) | As in paragraph (2) |
 
 ## Article 7 (Retention Period)
