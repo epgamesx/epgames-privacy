@@ -40,7 +40,7 @@ The Company collects the following items to provide the Service, answer inquirie
 | Purchases | App Store (Google Play, ONE store, App Store) payment approval information, order number, date and time, amount and currency of payment |
 | Inquiries | Email address, content of the inquiry, attachments, account ID |
 | Events and promotions (only when held) | Name, contact details, email address, delivery address (for physical prizes) |
-| Generated automatically while using the Service | IP address, service usage records, error (crash) logs, ad interaction information, ad consent status (EEA/UK) |
+| Generated automatically while using the Service | IP address, approximate region estimated from the IP address (precise location such as GPS is not collected), service usage records, error (crash) logs, ad interaction information, ad consent status (EEA/UK) |
 
 The Company collects personal information through:
 
