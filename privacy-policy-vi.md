@@ -122,9 +122,9 @@ Nếu Công ty muốn sử dụng dữ liệu cá nhân ngoài các mục đích
 
 (4) Nếu có lý do chính đáng theo pháp luật để từ chối yêu cầu xem · chỉnh sửa, Công ty sẽ thông báo ngay lý do cho Thành viên.
 
-(5) Trường hợp cần xử lý dữ liệu cá nhân của trẻ em dưới 14 tuổi, Công ty sẽ xin sự đồng ý của người đại diện theo pháp luật và có thể yêu cầu thông tin tối thiểu như họ tên, thông tin liên hệ của người đại diện theo pháp luật cho mục đích này. Người đại diện theo pháp luật có thể yêu cầu xem, chỉnh sửa · xóa hoặc rút lại sự đồng ý đối với dữ liệu cá nhân của trẻ.
+(5) Trường hợp cần xử lý dữ liệu cá nhân của trẻ em chưa đủ độ tuổi do pháp luật của quốc gia nơi trẻ cư trú quy định (Đại Hàn Dân Quốc: 14 tuổi), Công ty sẽ xin sự đồng ý của người đại diện theo pháp luật (cha mẹ hoặc người giám hộ) và có thể yêu cầu thông tin tối thiểu như họ tên, thông tin liên hệ của người đại diện theo pháp luật cho mục đích này. Người đại diện theo pháp luật có thể yêu cầu xem, chỉnh sửa · xóa hoặc rút lại sự đồng ý đối với dữ liệu cá nhân của trẻ. Ví dụ về độ tuổi này: 16 tuổi — Đức, Hà Lan, Ireland, Ba Lan, Hungary, Romania, Croatia, Luxembourg, Slovakia, Liechtenstein / 15 tuổi — Pháp, Séc, Hy Lạp, Slovenia / 18 tuổi — Indonesia, Malaysia, Ấn Độ, Colombia / 20 tuổi — Thái Lan. Đối với các quốc gia khác, áp dụng độ tuổi do pháp luật của quốc gia đó quy định.
 
-(6) Về nguyên tắc, Dịch vụ của Công ty không hướng đến trẻ em dưới 14 tuổi; nếu biết dữ liệu cá nhân của trẻ em đã bị thu thập mà không có sự đồng ý của người đại diện theo pháp luật, Công ty sẽ xóa ngay.
+(6) Về nguyên tắc, Dịch vụ của Công ty không hướng đến trẻ em chưa đủ độ tuổi nêu tại khoản (5); nếu biết dữ liệu cá nhân của trẻ em đã bị thu thập mà không có sự đồng ý của người đại diện theo pháp luật, Công ty sẽ xóa ngay.
 
 ## Điều 10 (Cài đặt · vận hành và từ chối công cụ tự động thu thập dữ liệu cá nhân)
 

@@ -122,9 +122,9 @@ Si la Empresa desea utilizar los datos personales para fines distintos de los an
 
 (4) Si existe un motivo legítimo conforme a la ley para denegar una solicitud de acceso o rectificación, la Empresa te comunicará el motivo sin demora.
 
-(5) Si la Empresa necesita tratar datos personales de un menor de 14 años, obtendrá el consentimiento de su representante legal y, para ello, podrá pedir la información mínima necesaria, como el nombre y los datos de contacto del representante legal. El representante legal puede solicitar el acceso, la rectificación o la supresión de los datos personales del menor, o la retirada del consentimiento.
+(5) Si la Empresa necesita tratar datos personales de un menor que no haya alcanzado la edad establecida por la ley de su país de residencia (14 años en la República de Corea), obtendrá el consentimiento de su representante legal (padre, madre o tutor) y, para ello, podrá pedir la información mínima necesaria, como el nombre y los datos de contacto del representante legal. El representante legal puede solicitar el acceso, la rectificación o la supresión de los datos personales del menor, o la retirada del consentimiento. Ejemplos de esa edad: 16 años — Alemania, Países Bajos, Irlanda, Polonia, Hungría, Rumanía, Croacia, Luxemburgo, Eslovaquia, Liechtenstein / 15 años — Francia, Chequia, Grecia, Eslovenia / 18 años — Indonesia, Malasia, India, Colombia / 20 años — Tailandia. En los demás países se aplica la edad establecida por la ley de ese país.
 
-(6) En principio, el Servicio de la Empresa no está dirigido a menores de 14 años. Si la Empresa tiene conocimiento de que se han recogido datos personales de un menor sin el consentimiento de su representante legal, los suprimirá sin demora.
+(6) En principio, el Servicio de la Empresa no está dirigido a menores que no hayan alcanzado la edad indicada en el apartado (5). Si la Empresa tiene conocimiento de que se han recogido datos personales de un menor sin el consentimiento de su representante legal, los suprimirá sin demora.
 
 ## Artículo 10 (Instalación, uso y rechazo de herramientas de recogida automática de datos personales)
 

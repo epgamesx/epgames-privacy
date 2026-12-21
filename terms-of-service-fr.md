@@ -55,7 +55,7 @@ Les présentes Conditions ont pour objet de définir les droits et obligations e
 
 (2) L'acceptation des Conditions s'effectue en sélectionnant le bouton « Accepter » lors du premier lancement du Service.
 
-(3) Les mineurs de moins de 14 ans ne peuvent utiliser le Service qu'avec le consentement de leur représentant légal, et la Société peut mettre en place une procédure pour le vérifier.
+(3) Les personnes n'ayant pas atteint l'âge fixé par la loi de leur pays de résidence (14 ans en République de Corée) ne peuvent utiliser le Service qu'avec le consentement de leur représentant légal (parent ou tuteur), et la Société peut mettre en place une procédure pour le vérifier. Exemples de cet âge : 16 ans — Allemagne, Pays-Bas, Irlande, Pologne, Hongrie, Roumanie, Croatie, Luxembourg, Slovaquie, Liechtenstein / 15 ans — France, Tchéquie, Grèce, Slovénie / 18 ans — Indonésie, Malaisie, Inde, Colombie / 20 ans — Thaïlande. Dans les autres pays, l'âge fixé par la loi du pays concerné s'applique.
 
 (4) La Société peut restreindre l'utilisation des Membres qui ne satisfont pas à la classification par âge indiquée par le Fournisseur de boutique d'applications selon le contenu du Service.
 
@@ -67,7 +67,7 @@ Les présentes Conditions ont pour objet de définir les droits et obligations e
 
 1. Lorsque la demande est faite en utilisant abusivement les informations d'autrui ou de fausses informations.
 2. Lorsque la personne a précédemment perdu la qualité de Membre pour violation des présentes Conditions.
-3. Lorsqu'un mineur de moins de 14 ans n'a pas obtenu le consentement de son représentant légal.
+3. Lorsqu'une personne n'ayant pas atteint l'âge fixé par la loi de son pays de résidence (14 ans en République de Corée) n'a pas obtenu le consentement de son représentant légal (parent ou tuteur).
 4. Lorsque le Service est destiné à être utilisé à des fins illicites ou commerciales.
 5. Lorsque le Service est accédé par des méthodes ou des programmes non autorisés par la Société.
 6. Dans les autres cas où la demande est faite en violation des présentes Conditions ou de la législation applicable.

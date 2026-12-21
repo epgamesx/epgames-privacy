@@ -122,9 +122,9 @@ Möchte das Unternehmen personenbezogene Daten für andere als die oben genannte
 
 (4) Besteht nach dem Gesetz ein berechtigter Grund, einen Antrag auf Auskunft oder Berichtigung abzulehnen, teilt das Unternehmen Ihnen den Grund unverzüglich mit.
 
-(5) Muss das Unternehmen personenbezogene Daten eines Kindes unter 14 Jahren verarbeiten, holt es die Einwilligung des gesetzlichen Vertreters ein und kann dafür die mindestens erforderlichen Angaben wie Name und Kontaktdaten des gesetzlichen Vertreters verlangen. Der gesetzliche Vertreter kann Auskunft über die personenbezogenen Daten des Kindes, deren Berichtigung oder Löschung oder den Widerruf der Einwilligung verlangen.
+(5) Muss das Unternehmen personenbezogene Daten eines Kindes verarbeiten, das das nach dem Recht seines Wohnsitzstaates maßgebliche Alter (in der Republik Korea 14 Jahre) noch nicht erreicht hat, holt es die Einwilligung des gesetzlichen Vertreters (Erziehungsberechtigten) ein und kann dafür die mindestens erforderlichen Angaben wie Name und Kontaktdaten des gesetzlichen Vertreters verlangen. Der gesetzliche Vertreter kann Auskunft über die personenbezogenen Daten des Kindes, deren Berichtigung oder Löschung oder den Widerruf der Einwilligung verlangen. Beispiele für dieses Alter: 16 Jahre — Deutschland, Niederlande, Irland, Polen, Ungarn, Rumänien, Kroatien, Luxemburg, Slowakei, Liechtenstein / 15 Jahre — Frankreich, Tschechien, Griechenland, Slowenien / 18 Jahre — Indonesien, Malaysia, Indien, Kolumbien / 20 Jahre — Thailand. In allen anderen Staaten gilt das nach dem dortigen Recht maßgebliche Alter.
 
-(6) Der Dienst des Unternehmens richtet sich grundsätzlich nicht an Kinder unter 14 Jahren. Erfährt das Unternehmen, dass personenbezogene Daten eines Kindes ohne Einwilligung des gesetzlichen Vertreters erhoben wurden, löscht es diese unverzüglich.
+(6) Der Dienst des Unternehmens richtet sich grundsätzlich nicht an Kinder, die das Alter nach Absatz 5 noch nicht erreicht haben. Erfährt das Unternehmen, dass personenbezogene Daten eines Kindes ohne Einwilligung des gesetzlichen Vertreters erhoben wurden, löscht es diese unverzüglich.
 
 ## Artikel 10 (Einrichtung, Betrieb und Ablehnung automatischer Erhebungsmittel)
 

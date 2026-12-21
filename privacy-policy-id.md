@@ -122,9 +122,9 @@ Jika Perusahaan bermaksud menggunakan data pribadi di luar tujuan di atas atau m
 
 (4) Jika berdasarkan peraturan perundang-undangan terdapat alasan sah untuk menolak permintaan akses · perbaikan, Perusahaan akan memberitahukan alasannya kepada Anggota tanpa penundaan.
 
-(5) Jika perlu memproses data pribadi anak di bawah usia 14 tahun, Perusahaan akan memperoleh persetujuan wali sah, dan untuk itu dapat meminta informasi minimum seperti nama dan kontak wali sah. Wali sah dapat meminta akses, perbaikan · penghapusan, atau penarikan persetujuan atas data pribadi anak.
+(5) Jika perlu memproses data pribadi anak yang belum mencapai usia yang ditetapkan oleh hukum negara tempat tinggalnya (14 tahun di Republik Korea), Perusahaan akan memperoleh persetujuan wali sah (orang tua atau wali), dan untuk itu dapat meminta informasi minimum seperti nama dan kontak wali sah. Wali sah dapat meminta akses, perbaikan · penghapusan, atau penarikan persetujuan atas data pribadi anak. Contoh usia tersebut: 16 tahun — Jerman, Belanda, Irlandia, Polandia, Hongaria, Rumania, Kroasia, Luksemburg, Slovakia, Liechtenstein / 15 tahun — Prancis, Ceko, Yunani, Slovenia / 18 tahun — Indonesia, Malaysia, India, Kolombia / 20 tahun — Thailand. Untuk negara lain, berlaku usia yang ditetapkan oleh hukum negara tersebut.
 
-(6) Pada prinsipnya, Layanan Perusahaan tidak ditujukan untuk anak di bawah usia 14 tahun. Jika Perusahaan mengetahui bahwa data pribadi anak telah dikumpulkan tanpa persetujuan wali sah, data tersebut akan dihapus tanpa penundaan.
+(6) Pada prinsipnya, Layanan Perusahaan tidak ditujukan untuk anak yang belum mencapai usia dalam ayat (5). Jika Perusahaan mengetahui bahwa data pribadi anak telah dikumpulkan tanpa persetujuan wali sah, data tersebut akan dihapus tanpa penundaan.
 
 ## Pasal 10 (Pemasangan · Pengoperasian dan Penolakan Perangkat Pengumpulan Data Pribadi Otomatis)
 

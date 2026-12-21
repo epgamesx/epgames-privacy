@@ -122,9 +122,9 @@ If the Company wishes to use personal information for other purposes or provide 
 
 (4) If there is a legitimate reason under law to refuse a request for access or correction, the Company will tell you the reason without delay.
 
-(5) If the Company must process the personal information of a child under 14, it obtains the consent of the legal representative and may ask for the minimum information needed for this, such as the representative's name and contact details. The legal representative may request access to, correction or deletion of, or withdrawal of consent for the child's personal information.
+(5) If the Company must process the personal information of a child under the age set by the law of the country where the child lives (14 in the Republic of Korea), it obtains the consent of the legal representative (parent or guardian) and may ask for the minimum information needed for this, such as the representative's name and contact details. The legal representative may request access to, correction or deletion of, or withdrawal of consent for the child's personal information. Examples of that age: 16 — Germany, the Netherlands, Ireland, Poland, Hungary, Romania, Croatia, Luxembourg, Slovakia, Liechtenstein / 15 — France, Czechia, Greece, Slovenia / 18 — Indonesia, Malaysia, India, Colombia / 20 — Thailand. In any other country, the age set by that country's law applies.
 
-(6) The Service is not, in principle, directed at children under 14. If the Company learns that a child's personal information was collected without the legal representative's consent, it deletes it without delay.
+(6) The Service is not, in principle, directed at children under the age in paragraph (5). If the Company learns that a child's personal information was collected without the legal representative's consent, it deletes it without delay.
 
 ## Article 10 (Automatic Collection Tools and How to Refuse Them)
 

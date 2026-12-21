@@ -55,7 +55,7 @@ Diese Nutzungsbedingungen regeln die Rechte und Pflichten zwischen EP Games (이
 
 (2) Die Zustimmung zu den Nutzungsbedingungen erfolgt durch Auswahl der Schaltfläche „Zustimmen“ beim ersten Start des Dienstes.
 
-(3) Kinder unter 14 Jahren dürfen den Dienst nur mit Zustimmung ihres gesetzlichen Vertreters nutzen; das Unternehmen kann ein Verfahren zur Überprüfung vorsehen.
+(3) Personen, die das nach dem Recht ihres Wohnsitzstaates maßgebliche Alter (in der Republik Korea 14 Jahre) noch nicht erreicht haben, dürfen den Dienst nur mit Zustimmung ihres gesetzlichen Vertreters (Erziehungsberechtigten) nutzen; das Unternehmen kann ein Verfahren zur Überprüfung vorsehen. Beispiele für dieses Alter: 16 Jahre — Deutschland, Niederlande, Irland, Polen, Ungarn, Rumänien, Kroatien, Luxemburg, Slowakei, Liechtenstein / 15 Jahre — Frankreich, Tschechien, Griechenland, Slowenien / 18 Jahre — Indonesien, Malaysia, Indien, Kolumbien / 20 Jahre — Thailand. In allen anderen Staaten gilt das nach dem dortigen Recht maßgebliche Alter.
 
 (4) Das Unternehmen kann je nach Inhalt des Dienstes die Nutzung durch Mitglieder beschränken, die nicht der vom App-Store-Betreiber angegebenen Altersfreigabe entsprechen.
 
@@ -67,7 +67,7 @@ Diese Nutzungsbedingungen regeln die Rechte und Pflichten zwischen EP Games (이
 
 1. wenn der Antrag unter missbräuchlicher Verwendung fremder Daten oder mit falschen Angaben gestellt wurde
 2. wenn die Mitgliedschaft bereits früher wegen Verstoßes gegen diese Nutzungsbedingungen entzogen wurde
-3. wenn ein Kind unter 14 Jahren nicht die Zustimmung seines gesetzlichen Vertreters eingeholt hat
+3. wenn eine Person, die das nach dem Recht ihres Wohnsitzstaates maßgebliche Alter (in der Republik Korea 14 Jahre) noch nicht erreicht hat, nicht die Zustimmung ihres gesetzlichen Vertreters (Erziehungsberechtigten) eingeholt hat
 4. wenn der Dienst zu unlauteren oder gewerblichen Zwecken genutzt werden soll
 5. wenn auf den Dienst mit vom Unternehmen nicht erlaubten Methoden oder Programmen zugegriffen wurde
 6. wenn der Antrag sonst unter Verstoß gegen diese Nutzungsbedingungen oder einschlägige Gesetze gestellt wurde

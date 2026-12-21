@@ -55,7 +55,7 @@
 
 (2) Việc đồng ý với Điều khoản được thực hiện bằng cách chọn nút "Đồng ý" khi khởi chạy Dịch vụ lần đầu.
 
-(3) Trẻ em dưới 14 tuổi chỉ được sử dụng Dịch vụ khi có sự đồng ý của người đại diện theo pháp luật, và Công ty có thể đặt ra thủ tục để xác nhận điều này.
+(3) Người chưa đủ độ tuổi do pháp luật của quốc gia nơi mình cư trú quy định (Đại Hàn Dân Quốc: 14 tuổi) chỉ được sử dụng Dịch vụ khi có sự đồng ý của người đại diện theo pháp luật (cha mẹ hoặc người giám hộ), và Công ty có thể đặt ra thủ tục để xác nhận điều này. Ví dụ về độ tuổi này: 16 tuổi — Đức, Hà Lan, Ireland, Ba Lan, Hungary, Romania, Croatia, Luxembourg, Slovakia, Liechtenstein / 15 tuổi — Pháp, Séc, Hy Lạp, Slovenia / 18 tuổi — Indonesia, Malaysia, Ấn Độ, Colombia / 20 tuổi — Thái Lan. Đối với các quốc gia khác, áp dụng độ tuổi do pháp luật của quốc gia đó quy định.
 
 (4) Công ty có thể hạn chế việc sử dụng của Thành viên không đáp ứng phân loại độ tuổi do Nhà cung cấp kho ứng dụng hiển thị theo nội dung của Dịch vụ.
 
@@ -67,7 +67,7 @@
 
 1. Trường hợp đăng ký bằng cách sử dụng trái phép thông tin của người khác hoặc thông tin sai sự thật.
 2. Trường hợp trước đây đã bị mất tư cách Thành viên do vi phạm Điều khoản này.
-3. Trường hợp trẻ em dưới 14 tuổi không có sự đồng ý của người đại diện theo pháp luật.
+3. Trường hợp người chưa đủ độ tuổi do pháp luật của quốc gia nơi mình cư trú quy định (Đại Hàn Dân Quốc: 14 tuổi) không có sự đồng ý của người đại diện theo pháp luật (cha mẹ hoặc người giám hộ).
 4. Trường hợp có ý định sử dụng Dịch vụ vì mục đích bất chính hoặc vì lợi nhuận.
 5. Trường hợp truy cập Dịch vụ bằng phương pháp hoặc chương trình không được Công ty cho phép.
 6. Các trường hợp khác đăng ký vi phạm Điều khoản này hoặc pháp luật liên quan.

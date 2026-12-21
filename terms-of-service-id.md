@@ -55,7 +55,7 @@ Ketentuan ini bertujuan untuk mengatur hak dan kewajiban antara EP Games (이피
 
 (2) Persetujuan atas Ketentuan diberikan dengan memilih tombol "Setuju" saat Layanan pertama kali dijalankan.
 
-(3) Anak di bawah usia 14 tahun hanya dapat menggunakan Layanan jika telah memperoleh persetujuan wali sah, dan Perusahaan dapat menyediakan prosedur untuk memastikannya.
+(3) Orang yang belum mencapai usia yang ditetapkan oleh hukum negara tempat tinggalnya (14 tahun di Republik Korea) hanya dapat menggunakan Layanan jika telah memperoleh persetujuan wali sah (orang tua atau wali), dan Perusahaan dapat menyediakan prosedur untuk memastikannya. Contoh usia tersebut: 16 tahun — Jerman, Belanda, Irlandia, Polandia, Hongaria, Rumania, Kroasia, Luksemburg, Slovakia, Liechtenstein / 15 tahun — Prancis, Ceko, Yunani, Slovenia / 18 tahun — Indonesia, Malaysia, India, Kolombia / 20 tahun — Thailand. Untuk negara lain, berlaku usia yang ditetapkan oleh hukum negara tersebut.
 
 (4) Sesuai isi Layanan, Perusahaan dapat membatasi penggunaan oleh Anggota yang tidak sesuai dengan klasifikasi usia yang ditampilkan oleh Operator Toko Aplikasi.
 
@@ -67,7 +67,7 @@ Ketentuan ini bertujuan untuk mengatur hak dan kewajiban antara EP Games (이피
 
 1. Jika permohonan dilakukan dengan mencuri informasi orang lain atau dengan informasi palsu
 2. Jika sebelumnya pernah kehilangan status Anggota karena melanggar Ketentuan ini
-3. Jika anak di bawah usia 14 tahun belum memperoleh persetujuan wali sah
+3. Jika orang yang belum mencapai usia yang ditetapkan oleh hukum negara tempat tinggalnya (14 tahun di Republik Korea) belum memperoleh persetujuan wali sah (orang tua atau wali)
 4. Jika bermaksud menggunakan Layanan untuk tujuan tidak sah atau komersial
 5. Jika mengakses Layanan dengan cara atau program yang tidak diizinkan Perusahaan
 6. Jika permohonan dilakukan dengan melanggar Ketentuan ini atau peraturan perundang-undangan terkait lainnya

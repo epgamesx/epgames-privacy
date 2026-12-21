@@ -55,7 +55,7 @@ Estos Términos tienen por objeto establecer los derechos y obligaciones entre E
 
 (2) La aceptación de los Términos se realiza seleccionando el botón "Aceptar" al ejecutar el Servicio por primera vez.
 
-(3) Los menores de 14 años solo pueden utilizar el Servicio con el consentimiento de su representante legal, y la Empresa podrá establecer un procedimiento para comprobarlo.
+(3) Las personas que no hayan alcanzado la edad establecida por la ley de su país de residencia (14 años en la República de Corea) solo pueden utilizar el Servicio con el consentimiento de su representante legal (padre, madre o tutor), y la Empresa podrá establecer un procedimiento para comprobarlo. Ejemplos de esa edad: 16 años — Alemania, Países Bajos, Irlanda, Polonia, Hungría, Rumanía, Croacia, Luxemburgo, Eslovaquia, Liechtenstein / 15 años — Francia, Chequia, Grecia, Eslovenia / 18 años — Indonesia, Malasia, India, Colombia / 20 años — Tailandia. En los demás países se aplica la edad establecida por la ley de ese país.
 
 (4) La Empresa podrá restringir el uso a los Miembros que no cumplan la clasificación por edades indicada por el Proveedor de tienda de aplicaciones según el contenido del Servicio.
 
@@ -67,7 +67,7 @@ Estos Términos tienen por objeto establecer los derechos y obligaciones entre E
 
 1. Cuando se solicite utilizando indebidamente la información de otra persona o información falsa.
 2. Cuando la persona haya perdido anteriormente la condición de Miembro por infringir estos Términos.
-3. Cuando un menor de 14 años no cuente con el consentimiento de su representante legal.
+3. Cuando una persona que no haya alcanzado la edad establecida por la ley de su país de residencia (14 años en la República de Corea) no cuente con el consentimiento de su representante legal (padre, madre o tutor).
 4. Cuando se pretenda utilizar el Servicio con fines ilícitos o comerciales.
 5. Cuando se acceda al Servicio mediante métodos o programas no permitidos por la Empresa.
 6. En otros casos en que se solicite en infracción de estos Términos o de la legislación aplicable.

@@ -55,7 +55,7 @@ Estes Termos têm por objeto estabelecer os direitos e deveres entre a EP Games 
 
 (2) A aceitação dos Termos é feita selecionando o botão "Aceitar" ao executar o Serviço pela primeira vez.
 
-(3) Menores de 14 anos somente podem utilizar o Serviço com o consentimento de seu representante legal, e a Empresa poderá estabelecer um procedimento para verificar isso.
+(3) As pessoas que não tenham atingido a idade estabelecida pela lei do seu país de residência (14 anos na República da Coreia) somente podem utilizar o Serviço com o consentimento de seu representante legal (pai, mãe ou responsável), e a Empresa poderá estabelecer um procedimento para verificar isso. Exemplos dessa idade: 16 anos — Alemanha, Países Baixos, Irlanda, Polônia, Hungria, Romênia, Croácia, Luxemburgo, Eslováquia, Liechtenstein / 15 anos — França, Tchéquia, Grécia, Eslovênia / 18 anos — Indonésia, Malásia, Índia, Colômbia / 20 anos — Tailândia. Nos demais países, aplica-se a idade estabelecida pela lei do respectivo país.
 
 (4) A Empresa poderá restringir o uso dos Membros que não atendam à classificação etária indicada pelo Provedor de loja de aplicativos de acordo com o conteúdo do Serviço.
 
@@ -67,7 +67,7 @@ Estes Termos têm por objeto estabelecer os direitos e deveres entre a EP Games 
 
 1. Quando a solicitação for feita utilizando indevidamente informações de outra pessoa ou informações falsas.
 2. Quando a pessoa tiver perdido anteriormente a condição de Membro por violar estes Termos.
-3. Quando um menor de 14 anos não tiver o consentimento de seu representante legal.
+3. Quando uma pessoa que não tenha atingido a idade estabelecida pela lei do seu país de residência (14 anos na República da Coreia) não tiver o consentimento de seu representante legal (pai, mãe ou responsável).
 4. Quando se pretender utilizar o Serviço para fins ilícitos ou comerciais.
 5. Quando o Serviço for acessado por métodos ou programas não permitidos pela Empresa.
 6. Em outros casos em que a solicitação for feita em violação destes Termos ou da legislação aplicável.

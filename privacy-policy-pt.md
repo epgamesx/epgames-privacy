@@ -122,9 +122,9 @@ Se a Empresa pretender utilizar os dados pessoais para finalidades diferentes da
 
 (4) Se houver motivo legítimo previsto em lei para recusar uma solicitação de acesso ou correção, a Empresa informará o motivo sem demora.
 
-(5) Se a Empresa precisar tratar dados pessoais de uma criança menor de 14 anos, obterá o consentimento do responsável legal e, para isso, poderá solicitar as informações mínimas necessárias, como o nome e o contato do responsável legal. O responsável legal pode solicitar o acesso, a correção ou a exclusão dos dados pessoais da criança, ou a revogação do consentimento.
+(5) Se a Empresa precisar tratar dados pessoais de uma criança que não tenha atingido a idade estabelecida pela lei do seu país de residência (14 anos na República da Coreia), obterá o consentimento do responsável legal (pai, mãe ou responsável) e, para isso, poderá solicitar as informações mínimas necessárias, como o nome e o contato do responsável legal. O responsável legal pode solicitar o acesso, a correção ou a exclusão dos dados pessoais da criança, ou a revogação do consentimento. Exemplos dessa idade: 16 anos — Alemanha, Países Baixos, Irlanda, Polônia, Hungria, Romênia, Croácia, Luxemburgo, Eslováquia, Liechtenstein / 15 anos — França, Tchéquia, Grécia, Eslovênia / 18 anos — Indonésia, Malásia, Índia, Colômbia / 20 anos — Tailândia. Nos demais países, aplica-se a idade estabelecida pela lei do respectivo país.
 
-(6) Em princípio, o Serviço da Empresa não é direcionado a crianças menores de 14 anos. Se a Empresa tomar conhecimento de que dados pessoais de uma criança foram coletados sem o consentimento do responsável legal, eles serão excluídos sem demora.
+(6) Em princípio, o Serviço da Empresa não é direcionado a crianças que não tenham atingido a idade indicada no item (5). Se a Empresa tomar conhecimento de que dados pessoais de uma criança foram coletados sem o consentimento do responsável legal, eles serão excluídos sem demora.
 
 ## Artigo 10 (Instalação, operação e recusa de ferramentas de coleta automática de dados pessoais)
 

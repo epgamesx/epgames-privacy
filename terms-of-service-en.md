@@ -55,7 +55,7 @@ These Terms set out the rights and obligations between EP Games (Representative:
 
 (2) You agree to these Terms by selecting "Agree" when you first launch the Service.
 
-(3) Children under 14 may use the Service only with the consent of a legal guardian. The Company may put in place a procedure to confirm this.
+(3) Anyone under the age set by the law of the country where they live (14 in the Republic of Korea) may use the Service only with the consent of a parent or legal guardian. The Company may put in place a procedure to confirm this. Examples of that age: 16 — Germany, the Netherlands, Ireland, Poland, Hungary, Romania, Croatia, Luxembourg, Slovakia, Liechtenstein / 15 — France, Czechia, Greece, Slovenia / 18 — Indonesia, Malaysia, India, Colombia / 20 — Thailand. In any other country, the age set by that country's law applies.
 
 (4) The Company may restrict use by Members who do not meet the age rating shown by the App Store.
 
@@ -67,7 +67,7 @@ These Terms set out the rights and obligations between EP Games (Representative:
 
 1. the applicant used someone else's information or false information;
 2. the applicant previously lost membership for violating these Terms;
-3. a child under 14 applied without a legal guardian's consent;
+3. a person under the age set by the law of the country where they live (14 in the Republic of Korea) applied without a parent's or legal guardian's consent;
 4. the applicant intends to use the Service for an improper or commercial purpose;
 5. the applicant accessed the Service by a method or program not permitted by the Company; or
 6. the application otherwise violates these Terms or applicable law.

@@ -122,9 +122,9 @@ Si la Société souhaite utiliser les données personnelles à d'autres fins que
 
 (4) S'il existe un motif légitime prévu par la loi pour refuser une demande d'accès ou de rectification, la Société vous en communique le motif sans délai.
 
-(5) Si la Société doit traiter les données personnelles d'un enfant de moins de 14 ans, elle obtient le consentement de son représentant légal et peut, à cette fin, demander les informations minimales nécessaires, comme le nom et les coordonnées du représentant légal. Le représentant légal peut demander l'accès, la rectification ou l'effacement des données personnelles de l'enfant, ou le retrait du consentement.
+(5) Si la Société doit traiter les données personnelles d'un enfant n'ayant pas atteint l'âge fixé par la loi de son pays de résidence (14 ans en République de Corée), elle obtient le consentement de son représentant légal (parent ou tuteur) et peut, à cette fin, demander les informations minimales nécessaires, comme le nom et les coordonnées du représentant légal. Le représentant légal peut demander l'accès, la rectification ou l'effacement des données personnelles de l'enfant, ou le retrait du consentement. Exemples de cet âge : 16 ans — Allemagne, Pays-Bas, Irlande, Pologne, Hongrie, Roumanie, Croatie, Luxembourg, Slovaquie, Liechtenstein / 15 ans — France, Tchéquie, Grèce, Slovénie / 18 ans — Indonésie, Malaisie, Inde, Colombie / 20 ans — Thaïlande. Dans les autres pays, l'âge fixé par la loi du pays concerné s'applique.
 
-(6) En principe, le Service de la Société ne s'adresse pas aux enfants de moins de 14 ans. Si la Société apprend que des données personnelles d'un enfant ont été collectées sans le consentement de son représentant légal, elle les supprime sans délai.
+(6) En principe, le Service de la Société ne s'adresse pas aux enfants n'ayant pas atteint l'âge visé au paragraphe (5). Si la Société apprend que des données personnelles d'un enfant ont été collectées sans le consentement de son représentant légal, elle les supprime sans délai.
 
 ## Article 10 (Installation, fonctionnement et refus des outils de collecte automatique de données personnelles)
 
