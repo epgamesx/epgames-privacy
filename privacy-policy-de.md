@@ -104,6 +104,8 @@ Möchte das Unternehmen personenbezogene Daten für andere als die oben genannte
 | Aufzeichnungen über Verbraucherbeschwerden oder Streitbeilegung | Gesetz über den Verbraucherschutz im elektronischen Geschäftsverkehr | 3 Jahre |
 | Aufzeichnungen über Kennzeichnung und Werbung | Gesetz über den Verbraucherschutz im elektronischen Geschäftsverkehr | 6 Monate |
 
+(4) Wenn Sie den Nicknamen eines anderen Mitglieds oder den Namen, die Beschreibung oder die Mitteilung einer Gilde melden, speichert das Unternehmen zur Bearbeitung der Meldung und zur Verhinderung von Missbrauch die Konto- bzw. Gildennummern des meldenden Mitglieds und des gemeldeten Mitglieds bzw. der gemeldeten Gilde, den gemeldeten Text und den Meldegrund 90 Tage lang ab dem Tag der Meldung und löscht sie danach.
+
 ## Artikel 8 (Verfahren und Methode der Vernichtung)
 
 (1) Das Unternehmen vernichtet personenbezogene Daten unverzüglich, sobald der Zweck ihrer Erhebung und Verwendung erreicht ist.

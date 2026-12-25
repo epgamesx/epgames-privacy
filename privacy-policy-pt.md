@@ -104,6 +104,8 @@ Se a Empresa pretender utilizar os dados pessoais para finalidades diferentes da
 | Registros de reclamações de consumidores ou resolução de disputas | Lei de Proteção do Consumidor no Comércio Eletrônico | 3 anos |
 | Registros de rotulagem e publicidade | Lei de Proteção do Consumidor no Comércio Eletrônico | 6 meses |
 
+(4) Se você denunciar o apelido de outro membro ou o nome, a apresentação ou o aviso de uma guilda, a Empresa armazenará os números de conta (ou de guilda) de quem denunciou e do membro ou da guilda denunciada, o texto denunciado e o motivo da denúncia, para tratar a denúncia e prevenir o uso indevido, por 90 dias a partir da data da denúncia, e depois os excluirá.
+
 ## Artigo 8 (Procedimento e método de eliminação)
 
 (1) A Empresa elimina os dados pessoais sem demora depois que a finalidade da coleta e do uso é atingida.

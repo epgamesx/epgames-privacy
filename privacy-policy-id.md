@@ -104,6 +104,8 @@ Jika Perusahaan bermaksud menggunakan data pribadi di luar tujuan di atas atau m
 | Catatan mengenai keluhan konsumen atau penanganan sengketa | Undang-Undang Perlindungan Konsumen dalam Perdagangan Elektronik | 3 tahun |
 | Catatan mengenai label · iklan | Undang-Undang Perlindungan Konsumen dalam Perdagangan Elektronik | 6 bulan |
 
+(4) Jika Anggota melaporkan nama panggilan Anggota lain atau nama, perkenalan, atau pengumuman guild, Perusahaan menyimpan nomor akun (guild) pelapor dan pihak yang dilaporkan, teks yang dilaporkan, serta alasan pelaporan untuk menangani laporan dan mencegah penyalahgunaan selama 90 hari sejak tanggal pelaporan, kemudian menghapusnya.
+
 ## Pasal 8 (Prosedur dan Cara Pemusnahan Data Pribadi)
 
 (1) Perusahaan memusnahkan data pribadi tanpa penundaan setelah tujuan pengumpulan dan penggunaannya tercapai.

@@ -104,6 +104,8 @@ If the Company wishes to use personal information for other purposes or provide 
 | Records of consumer complaints or dispute handling | Act on Consumer Protection in Electronic Commerce | 3 years |
 | Records of labeling and advertising | Act on Consumer Protection in Electronic Commerce | 6 months |
 
+(4) When you report another member's nickname or a guild's name, introduction or notice, the Company stores the account (guild) numbers of the reporting member and of the reported member or guild, the reported text and the reason for the report, in order to handle the report and prevent misuse, for 90 days from the date of the report, and then deletes them.
+
 ## Article 8 (Procedure and Method of Destruction)
 
 (1) The Company destroys personal information without delay once the purpose of collection and use has been achieved.

@@ -104,6 +104,8 @@ Si la Société souhaite utiliser les données personnelles à d'autres fins que
 | Dossiers relatifs aux réclamations des consommateurs ou au règlement des litiges | Loi sur la protection des consommateurs dans le commerce électronique | 3 ans |
 | Dossiers relatifs à l'étiquetage et à la publicité | Loi sur la protection des consommateurs dans le commerce électronique | 6 mois |
 
+(4) Si vous signalez le pseudo d'un autre membre ou le nom, la présentation ou l'annonce d'une guilde, la Société conserve les numéros de compte (ou de guilde) de l'auteur du signalement et du membre ou de la guilde signalés, le texte signalé et le motif du signalement, afin de traiter le signalement et de prévenir les abus, pendant 90 jours à compter de la date du signalement, puis les supprime.
+
 ## Article 8 (Procédure et méthode de destruction)
 
 (1) La Société détruit sans délai les données personnelles une fois la finalité de leur collecte et de leur utilisation atteinte.

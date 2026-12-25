@@ -104,6 +104,8 @@ Si la Empresa desea utilizar los datos personales para fines distintos de los an
 | Registros de reclamaciones de consumidores o resolución de disputas | Ley de Protección del Consumidor en el Comercio Electrónico | 3 años |
 | Registros de etiquetado y publicidad | Ley de Protección del Consumidor en el Comercio Electrónico | 6 meses |
 
+(4) Si reportas el apodo de otro miembro o el nombre, la presentación o el aviso de un gremio, la Empresa guarda los números de cuenta (o de gremio) de quien reporta y del miembro o gremio reportado, el texto reportado y el motivo del reporte, con el fin de tramitar el reporte y prevenir usos indebidos, durante 90 días desde la fecha del reporte, y después los elimina.
+
 ## Artículo 8 (Procedimiento y método de destrucción)
 
 (1) La Empresa destruye los datos personales sin demora una vez cumplida la finalidad de su recogida y uso.

@@ -104,6 +104,8 @@ Nếu Công ty muốn sử dụng dữ liệu cá nhân ngoài các mục đích
 | Hồ sơ về khiếu nại của người tiêu dùng hoặc giải quyết tranh chấp | Luật Bảo vệ người tiêu dùng trong thương mại điện tử | 3 năm |
 | Hồ sơ về ghi nhãn · quảng cáo | Luật Bảo vệ người tiêu dùng trong thương mại điện tử | 6 tháng |
 
+(4) Khi Thành viên báo cáo biệt danh của Thành viên khác hoặc tên, phần giới thiệu, thông báo của bang hội, Công ty lưu số tài khoản (bang hội) của người báo cáo và của đối tượng bị báo cáo, nội dung bị báo cáo và lý do báo cáo trong 90 ngày kể từ ngày báo cáo để xử lý báo cáo và ngăn chặn hành vi sử dụng sai trái, sau đó xóa.
+
 ## Điều 8 (Trình tự và phương thức hủy dữ liệu cá nhân)
 
 (1) Công ty hủy dữ liệu cá nhân ngay sau khi mục đích thu thập và sử dụng đã đạt được.
