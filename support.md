@@ -14,3 +14,5 @@
 - [Português](support-pt)
 - [Français](support-fr)
 - [Tiếng Việt](support-vi)
+
+- 데이터 삭제 요청 · Data deletion: [한국어](support-ko#data-deletion) · [English](support-en#data-deletion)
