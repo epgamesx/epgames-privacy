@@ -40,7 +40,7 @@ Perusahaan mengumpulkan data berikut untuk menyediakan Layanan, menanggapi perta
 | Penggunaan layanan berbayar | Informasi persetujuan pembayaran dari toko aplikasi (Google Play, ONE store, App Store), nomor pesanan, waktu pembayaran, jumlah dan mata uang pembayaran |
 | Pertanyaan pelanggan | Alamat email, isi pertanyaan, lampiran, ID akun |
 | Partisipasi dalam acara · promosi (hanya saat diadakan) | Nama, kontak, alamat email, alamat untuk penerimaan hadiah (untuk hadiah fisik) |
-| Dihasilkan secara otomatis selama penggunaan Layanan | Alamat IP, perkiraan wilayah berdasarkan alamat IP (lokasi akurat seperti GPS tidak dikumpulkan), catatan penggunaan layanan, log kesalahan (crash), informasi respons iklan, status persetujuan iklan (Wilayah Ekonomi Eropa · Inggris) |
+| Dihasilkan secara otomatis selama penggunaan Layanan | Alamat IP, perkiraan wilayah berdasarkan alamat IP (lokasi akurat seperti GPS tidak dikumpulkan), catatan penggunaan layanan, log kesalahan (crash), informasi respons iklan, status persetujuan iklan (Wilayah Ekonomi Eropa · Inggris), token perangkat untuk notifikasi push (jika notifikasi perangkat diizinkan) |
 
 Perusahaan mengumpulkan data pribadi melalui cara berikut.
 
@@ -69,7 +69,7 @@ Jika Perusahaan bermaksud menggunakan data pribadi di luar tujuan di atas atau m
 | Penerima penyerahan | Pekerjaan yang diserahkan | Jangka waktu penyimpanan dan penggunaan |
 | --- | --- | --- |
 | AFI, Inc. (operator layanan server game "BACKND (뒤끝)" · Republik Korea) | Akun · login, penyimpanan data game, verifikasi tanda terima pembayaran, peringkat · guild · surat · pengumuman, penyimpanan catatan game (log), pemrosesan penghapusan akun | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
-| Google LLC (Firebase Analytics · Firebase Crashlytics · Firebase Remote Config) | Analisis statistik penggunaan, pencatatan kesalahan (crash), konfigurasi jarak jauh | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
+| Google LLC (Firebase Analytics · Firebase Crashlytics · Firebase Remote Config · Firebase Cloud Messaging) | Analisis statistik penggunaan, pencatatan kesalahan (crash), konfigurasi jarak jauh, penyampaian notifikasi push | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
 | Google LLC (Login Google · Pembayaran Google Play) | Penautan login akun Google, pemrosesan pembayaran dalam aplikasi | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
 | Google LLC (Google AdMob · alat persetujuan iklan UMP) | Penayangan iklan berhadiah di dalam Layanan, pengukuran kinerja iklan, pengumpulan persetujuan iklan | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Penayangan iklan berhadiah di dalam Layanan (saat tidak ada iklan Google AdMob dan pada versi ONE store), pengukuran kinerja iklan | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
@@ -84,7 +84,7 @@ Jika Perusahaan bermaksud menggunakan data pribadi di luar tujuan di atas atau m
 
 | Penerima (kontak) | Negara tujuan | Data yang ditransfer | Waktu dan cara transfer | Tujuan penggunaan | Jangka waktu penyimpanan · penggunaan |
 | --- | --- | --- | --- | --- | --- |
-| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Amerika Serikat (dan negara tempat Google mengoperasikan pusat data) | Informasi perangkat, pengenal iklan, catatan penggunaan · kesalahan, catatan pembayaran, pengenal akun | Sewaktu-waktu selama Layanan digunakan, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
+| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Amerika Serikat (dan negara tempat Google mengoperasikan pusat data) | Informasi perangkat, pengenal iklan, catatan penggunaan · kesalahan, catatan pembayaran, pengenal akun, token perangkat untuk notifikasi push (jika notifikasi perangkat diizinkan) | Sewaktu-waktu selama Layanan digunakan, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | Amerika Serikat dan negara lain tempat Unity memproses data | Informasi perangkat, pengenal iklan, alamat IP, informasi respons iklan | Saat iklan dimuat dan ditampilkan, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
 | Apple Inc. (versi iOS)<br>(https://www.apple.com/legal/privacy/contact/) | Amerika Serikat | Pengenal akun, catatan pembayaran | Saat login · pembayaran, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
 

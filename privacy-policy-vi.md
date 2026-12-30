@@ -40,7 +40,7 @@ Công ty thu thập các thông tin sau để cung cấp Dịch vụ, trả lờ
 | Sử dụng dịch vụ trả phí | Thông tin phê duyệt thanh toán của chợ ứng dụng (Google Play, ONE store, App Store), mã đơn hàng, thời gian thanh toán, số tiền và loại tiền thanh toán |
 | Yêu cầu hỗ trợ khách hàng | Địa chỉ email, nội dung yêu cầu, tệp đính kèm, ID tài khoản |
 | Tham gia sự kiện · khuyến mãi (chỉ khi tổ chức) | Họ tên, thông tin liên hệ, địa chỉ email, địa chỉ nhận quà (trường hợp quà hiện vật) |
-| Tự động tạo ra trong quá trình sử dụng Dịch vụ | Địa chỉ IP, khu vực ước tính từ địa chỉ IP (không thu thập vị trí chính xác như GPS), lịch sử sử dụng dịch vụ, nhật ký lỗi (sự cố), thông tin phản hồi quảng cáo, trạng thái đồng ý quảng cáo (Khu vực Kinh tế Châu Âu · Vương quốc Anh) |
+| Tự động tạo ra trong quá trình sử dụng Dịch vụ | Địa chỉ IP, khu vực ước tính từ địa chỉ IP (không thu thập vị trí chính xác như GPS), lịch sử sử dụng dịch vụ, nhật ký lỗi (sự cố), thông tin phản hồi quảng cáo, trạng thái đồng ý quảng cáo (Khu vực Kinh tế Châu Âu · Vương quốc Anh), mã thông báo thiết bị (token) dùng cho thông báo đẩy (nếu bạn cho phép thông báo trên thiết bị) |
 
 Công ty thu thập dữ liệu cá nhân bằng các phương thức sau.
 
@@ -69,7 +69,7 @@ Nếu Công ty muốn sử dụng dữ liệu cá nhân ngoài các mục đích
 | Bên nhận ủy thác | Nội dung công việc ủy thác | Thời hạn lưu giữ và sử dụng |
 | --- | --- | --- |
 | AFI, Inc. (đơn vị vận hành dịch vụ máy chủ game "BACKND (뒤끝)" · Đại Hàn Dân Quốc) | Tài khoản · đăng nhập, lưu trữ dữ liệu game, xác minh biên lai thanh toán, bảng xếp hạng · bang hội · thư · thông báo, lưu giữ nhật ký game, xử lý xóa tài khoản | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
-| Google LLC (Firebase Analytics · Firebase Crashlytics · Firebase Remote Config) | Phân tích thống kê sử dụng, ghi nhận lỗi (sự cố), cấu hình từ xa | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
+| Google LLC (Firebase Analytics · Firebase Crashlytics · Firebase Remote Config · Firebase Cloud Messaging) | Phân tích thống kê sử dụng, ghi nhận lỗi (sự cố), cấu hình từ xa, chuyển thông báo đẩy | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
 | Google LLC (Đăng nhập Google · Thanh toán Google Play) | Liên kết đăng nhập tài khoản Google, xử lý thanh toán trong ứng dụng | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
 | Google LLC (Google AdMob · công cụ xin đồng ý quảng cáo UMP) | Hiển thị quảng cáo có thưởng trong Dịch vụ, đo lường hiệu quả quảng cáo, thu thập sự đồng ý quảng cáo | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Hiển thị quảng cáo có thưởng trong Dịch vụ (khi không có quảng cáo Google AdMob và trên bản ONE store), đo lường hiệu quả quảng cáo | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
@@ -84,7 +84,7 @@ Nếu Công ty muốn sử dụng dữ liệu cá nhân ngoài các mục đích
 
 | Bên nhận (liên hệ) | Quốc gia nhận | Thông tin chuyển | Thời điểm và phương thức chuyển | Mục đích sử dụng | Thời hạn lưu giữ · sử dụng |
 | --- | --- | --- | --- | --- | --- |
-| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Hoa Kỳ (và các quốc gia nơi Google vận hành trung tâm dữ liệu) | Thông tin thiết bị, mã định danh quảng cáo, lịch sử sử dụng · lỗi, lịch sử thanh toán, mã định danh tài khoản | Thường xuyên trong khi sử dụng Dịch vụ, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
+| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Hoa Kỳ (và các quốc gia nơi Google vận hành trung tâm dữ liệu) | Thông tin thiết bị, mã định danh quảng cáo, lịch sử sử dụng · lỗi, lịch sử thanh toán, mã định danh tài khoản, mã thông báo thiết bị (token) dùng cho thông báo đẩy (nếu bạn cho phép thông báo trên thiết bị) | Thường xuyên trong khi sử dụng Dịch vụ, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | Hoa Kỳ và các quốc gia khác nơi Unity xử lý dữ liệu | Thông tin thiết bị, mã định danh quảng cáo, địa chỉ IP, thông tin phản hồi quảng cáo | Khi tải và hiển thị quảng cáo, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
 | Apple Inc. (bản iOS)<br>(https://www.apple.com/legal/privacy/contact/) | Hoa Kỳ | Mã định danh tài khoản, lịch sử thanh toán | Khi đăng nhập · thanh toán, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
 

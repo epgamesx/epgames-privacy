@@ -40,7 +40,7 @@ EP Games（이피게임즈，代表 오성옥，以下简称“本公司”）�
 | 使用付费服务 | 应用商店（Google Play、ONE store、App Store）支付授权信息、订单号、支付时间、支付金额及支付币种 |
 | 客户咨询 | 电子邮箱地址、咨询内容、附件、账号 ID |
 | 参加活动·促销（仅在举办时） | 姓名、联系方式、电子邮箱地址、领取奖品的地址（实物奖品时） |
-| 使用服务过程中自动生成 | IP 地址、根据 IP 地址推测的大致地区（不收集 GPS 等精确位置）、服务使用记录、错误（崩溃）日志、广告互动信息、广告同意状态（欧洲经济区·英国） |
+| 使用服务过程中自动生成 | IP 地址、根据 IP 地址推测的大致地区（不收集 GPS 等精确位置）、服务使用记录、错误（崩溃）日志、广告互动信息、广告同意状态（欧洲经济区·英国）、用于推送通知的设备令牌（允许设备通知时） |
 
 本公司通过以下方式收集个人信息。
 
@@ -69,7 +69,7 @@ EP Games（이피게임즈，代表 오성옥，以下简称“本公司”）�
 | 受托方 | 委托业务内容 | 保存及使用期限 |
 | --- | --- | --- |
 | 株式会社 AFI（游戏服务器服务“BACKND（뒤끝）”运营方·大韩民国） | 账号·登录、游戏数据存储、支付凭证验证、排行榜·公会·邮件·公告、游戏记录（日志）保存、注销账号处理 | 至注销账号或委托合同终止时 |
-| Google LLC（Firebase Analytics·Firebase Crashlytics·Firebase Remote Config） | 使用统计分析、错误（崩溃）记录、远程配置 | 至注销账号或委托合同终止时 |
+| Google LLC（Firebase Analytics·Firebase Crashlytics·Firebase Remote Config·Firebase Cloud Messaging） | 使用统计分析、错误（崩溃）记录、远程配置、传递推送通知 | 至注销账号或委托合同终止时 |
 | Google LLC（Google 登录·Google Play 支付） | 关联 Google 账号登录、处理应用内支付 | 至注销账号或委托合同终止时 |
 | Google LLC（Google AdMob·广告同意工具 UMP） | 在本服务内展示激励广告、衡量广告效果、收集广告同意 | 至注销账号或委托合同终止时 |
 | Unity Technologies（Unity LevelPlay·Unity Ads·ironSource Ads） | 在本服务内展示激励广告（无 Google AdMob 广告时及 ONE store 版）、衡量广告效果 | 至注销账号或委托合同终止时 |
@@ -84,7 +84,7 @@ EP Games（이피게임즈，代表 오성옥，以下简称“本公司”）�
 
 | 接收方（联系方式） | 转移目的国 | 转移项目 | 转移时间及方式 | 使用目的 | 保存·使用期限 |
 | --- | --- | --- | --- | --- | --- |
-| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | 美国（及 Google 运营数据中心的国家） | 设备信息、广告标识符、使用·错误记录、支付记录、账号标识符 | 使用本服务期间随时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
+| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | 美国（及 Google 运营数据中心的国家） | 设备信息、广告标识符、使用·错误记录、支付记录、账号标识符、用于推送通知的设备令牌（允许设备通知时） | 使用本服务期间随时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | 美国等 Unity 处理数据的国家 | 设备信息、广告标识符、IP 地址、广告互动信息 | 加载和展示广告时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
 | Apple Inc.（iOS 版）<br>(https://www.apple.com/legal/privacy/contact/) | 美国 | 账号标识符、支付记录 | 登录·支付时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
 

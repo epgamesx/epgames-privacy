@@ -40,7 +40,7 @@ EP Games（이피게임즈，代表 오성옥，以下稱「本公司」）重�
 | 使用付費服務 | 應用程式商店（Google Play、ONE store、App Store）付款授權資訊、訂單編號、付款時間、付款金額及付款幣別 |
 | 客服詢問 | 電子郵件地址、詢問內容、附件、帳號 ID |
 | 參加活動、促銷（僅於舉辦時） | 姓名、聯絡方式、電子郵件地址、領取獎品的地址（實體獎品時） |
-| 使用服務過程中自動產生 | IP 位址、依 IP 位址推估的大略地區（不蒐集 GPS 等精確位置）、服務使用紀錄、錯誤（當機）紀錄、廣告互動資訊、廣告同意狀態（歐洲經濟區、英國） |
+| 使用服務過程中自動產生 | IP 位址、依 IP 位址推估的大略地區（不蒐集 GPS 等精確位置）、服務使用紀錄、錯誤（當機）紀錄、廣告互動資訊、廣告同意狀態（歐洲經濟區、英國）、用於推播通知的裝置權杖（允許裝置通知時） |
 
 本公司透過下列方式蒐集個人資料。
 
@@ -69,7 +69,7 @@ EP Games（이피게임즈，代表 오성옥，以下稱「本公司」）重�
 | 受託者 | 委託業務內容 | 保存及利用期間 |
 | --- | --- | --- |
 | 株式會社 AFI（遊戲伺服器服務「BACKND（뒤끝）」經營者、大韓民國） | 帳號、登入、遊戲資料儲存、付款收據驗證、排行榜、公會、信件、公告、遊戲紀錄（日誌）保存、註銷帳號處理 | 至註銷帳號或委託契約終止時 |
-| Google LLC（Firebase Analytics、Firebase Crashlytics、Firebase Remote Config） | 使用統計分析、錯誤（當機）紀錄、遠端設定 | 至註銷帳號或委託契約終止時 |
+| Google LLC（Firebase Analytics、Firebase Crashlytics、Firebase Remote Config、Firebase Cloud Messaging） | 使用統計分析、錯誤（當機）紀錄、遠端設定、遞送推播通知 | 至註銷帳號或委託契約終止時 |
 | Google LLC（Google 登入、Google Play 付款） | 連結 Google 帳號登入、處理應用程式內付款 | 至註銷帳號或委託契約終止時 |
 | Google LLC（Google AdMob、廣告同意工具 UMP） | 於本服務內刊登獎勵廣告、衡量廣告成效、蒐集廣告同意 | 至註銷帳號或委託契約終止時 |
 | Unity Technologies（Unity LevelPlay、Unity Ads、ironSource Ads） | 於本服務內刊登獎勵廣告（無 Google AdMob 廣告時及 ONE store 版）、衡量廣告成效 | 至註銷帳號或委託契約終止時 |
@@ -84,7 +84,7 @@ EP Games（이피게임즈，代表 오성옥，以下稱「本公司」）重�
 
 | 接收者（聯絡方式） | 傳輸目的國 | 傳輸項目 | 傳輸時間及方式 | 利用目的 | 保存、利用期間 |
 | --- | --- | --- | --- | --- | --- |
-| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | 美國（及 Google 營運資料中心的國家） | 裝置資訊、廣告識別碼、使用、錯誤紀錄、付款紀錄、帳號識別碼 | 使用本服務期間隨時，透過加密網路傳輸 | 同第2項表格 | 同第2項表格 |
+| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | 美國（及 Google 營運資料中心的國家） | 裝置資訊、廣告識別碼、使用、錯誤紀錄、付款紀錄、帳號識別碼、用於推播通知的裝置權杖（允許裝置通知時） | 使用本服務期間隨時，透過加密網路傳輸 | 同第2項表格 | 同第2項表格 |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | 美國等 Unity 處理資料的國家 | 裝置資訊、廣告識別碼、IP 位址、廣告互動資訊 | 載入及顯示廣告時，透過加密網路傳輸 | 同第2項表格 | 同第2項表格 |
 | Apple Inc.（iOS 版）<br>(https://www.apple.com/legal/privacy/contact/) | 美國 | 帳號識別碼、付款紀錄 | 登入、付款時，透過加密網路傳輸 | 同第2項表格 | 同第2項表格 |
 

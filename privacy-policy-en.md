@@ -318,4 +318,4 @@ Business information: EP Games · Representative 오성옥 · Business registrat
 | Game | What applies |
 | --- | --- |
 | 조선맞고록 (Joseon Matgo) | Follows the corresponding provisions of the [previous policy](privacy-policy-en-20261106) |
-| Tiny Heroes: Idle RPG | Follows the corresponding provisions of the [previous policy](privacy-policy-en-20261106) |
+| Tiny Heroes: Idle RPG | Follows the corresponding provisions of the [previous policy](privacy-policy-en-20261106). In addition, if you allow device notifications, a device token for push notifications is processed; delivering push notifications is outsourced to Google LLC (Firebase Cloud Messaging; transferred to the United States and other countries where Google operates data centers) |

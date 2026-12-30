@@ -40,7 +40,7 @@ A Empresa coleta os seguintes dados para oferecer o Serviço, responder a solici
 | Uso de serviços pagos | Dados de autorização de pagamento da loja de aplicativos (Google Play, ONE store, App Store), número do pedido, data e hora do pagamento, valor e moeda do pagamento |
 | Atendimento ao cliente | Endereço de e-mail, conteúdo da solicitação, anexos, ID da conta |
 | Participação em eventos e promoções (somente quando realizados) | Nome, contato, endereço de e-mail, endereço para entrega de prêmios (no caso de prêmios físicos) |
-| Gerados automaticamente durante o uso do Serviço | Endereço IP, região aproximada estimada a partir do endereço IP (não coletamos localização precisa, como GPS), histórico de uso do Serviço, registros de erros (falhas), informações de interação com anúncios, status do consentimento de publicidade (Espaço Econômico Europeu · Reino Unido) |
+| Gerados automaticamente durante o uso do Serviço | Endereço IP, região aproximada estimada a partir do endereço IP (não coletamos localização precisa, como GPS), histórico de uso do Serviço, registros de erros (falhas), informações de interação com anúncios, status do consentimento de publicidade (Espaço Econômico Europeu · Reino Unido), token do aparelho para notificações push (se você permitiu as notificações do aparelho) |
 
 A Empresa coleta dados pessoais das seguintes formas:
 
@@ -69,7 +69,7 @@ Se a Empresa pretender utilizar os dados pessoais para finalidades diferentes da
 | Operador | Atividades terceirizadas | Prazo de retenção e uso |
 | --- | --- | --- |
 | AFI, Inc. (operadora do serviço de servidores de jogos "BACKND (뒤끝)" · República da Coreia) | Conta e login, armazenamento de dados do jogo, verificação de recibos de pagamento, rankings · guildas · correio · avisos, guarda de registros do jogo (logs), processamento da exclusão de contas | Até a exclusão da conta ou o término do contrato de terceirização |
-| Google LLC (Firebase Analytics · Firebase Crashlytics · Firebase Remote Config) | Análise de estatísticas de uso, registro de erros (falhas), configuração remota | Até a exclusão da conta ou o término do contrato de terceirização |
+| Google LLC (Firebase Analytics · Firebase Crashlytics · Firebase Remote Config · Firebase Cloud Messaging) | Análise de estatísticas de uso, registro de erros (falhas), configuração remota, entrega de notificações push | Até a exclusão da conta ou o término do contrato de terceirização |
 | Google LLC (Login do Google · Faturamento do Google Play) | Vinculação de login com a conta Google, processamento de pagamentos no aplicativo | Até a exclusão da conta ou o término do contrato de terceirização |
 | Google LLC (Google AdMob · ferramenta de consentimento de publicidade UMP) | Exibição de anúncios premiados no Serviço, medição do desempenho dos anúncios, coleta do consentimento de publicidade | Até a exclusão da conta ou o término do contrato de terceirização |
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Exibição de anúncios premiados no Serviço (quando não houver anúncio do Google AdMob e na versão ONE store), medição do desempenho dos anúncios | Até a exclusão da conta ou o término do contrato de terceirização |
@@ -84,7 +84,7 @@ Se a Empresa pretender utilizar os dados pessoais para finalidades diferentes da
 
 | Destinatário (contato) | País de destino | Dados transferidos | Momento e forma da transferência | Finalidade | Prazo de retenção e uso |
 | --- | --- | --- | --- | --- | --- |
-| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Estados Unidos (e outros países onde o Google opera data centers) | Informações do aparelho, identificador de publicidade, registros de uso e erros, histórico de pagamentos, identificador da conta | Continuamente durante o uso do Serviço, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
+| Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Estados Unidos (e outros países onde o Google opera data centers) | Informações do aparelho, identificador de publicidade, registros de uso e erros, histórico de pagamentos, identificador da conta, token do aparelho para notificações push (se você permitiu as notificações do aparelho) | Continuamente durante o uso do Serviço, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | Estados Unidos e outros países onde a Unity trata dados | Informações do aparelho, identificador de publicidade, endereço IP, informações de interação com anúncios | Ao carregar e exibir anúncios, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
 | Apple Inc. (versão iOS)<br>(https://www.apple.com/legal/privacy/contact/) | Estados Unidos | Identificador da conta, histórico de pagamentos | No login e no pagamento, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
 
