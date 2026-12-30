@@ -92,10 +92,53 @@ Pop Muse has no account. Follow "Games without an account" under [Data Deletion 
 - Deleted automatically: user-level usage statistics within 14 months after you last use the game, and crash reports after 90 days
 - To delete purchase information, please email us. Records we must keep by law are deleted when the required period ends.
 
+## Tiny Heroes FAQ
+
+When you contact us, please include your nickname, your **Player ID** (copy it under "Settings → Account") and the store you downloaded the game from (Google Play or ONE store). For payment matters, please also include the store order number.
+
+### How do I keep my progress or move it to another device?
+
+If you started as a guest, link a Google account under **"Settings → Account → Link Account"**. On the new device, tap **"Sign in with Google"** on the login screen and use the same Google account to continue. A Google account already linked to another game account cannot be used.
+
+### I paid, but I don't see my item
+
+Items you buy are sent to your in-game **"Mailbox"**. Claim them there to use them.
+
+If the item is not in your Mailbox, close the game completely and start it again. The game then picks up any payment check that was not finished. If it is still missing, email us with the store order number.
+
+### I bought Remove Ads, but it isn't working
+
+Check your **"Mailbox"** first. **"Remove Ads"** takes effect once you claim it there.
+
+If you have already claimed it and it isn't working, tap **"Settings → Account → Restore Purchases"**. You need to be signed in with the store account you bought it with. Remove Ads is the only item that can be restored this way.
+
+### How do I get a refund?
+
+Please request the refund from the store where you bought the item. The store decides whether and when to refund.
+
+After a refund, the items from that payment are taken back in the game, and anything you already used may remain as "Diamonds to Return". See Chapter 7 of the [Operation Policy](operation-policy-en) for details.
+
+### Where do I enter a coupon?
+
+Enter the code under **"Settings → Account → Enter Coupon"** and the reward is sent to your **"Mailbox"**. Coupons that have expired or have already been used cannot be used.
+
+### How do I report or block a player or guild?
+
+Tap **"Report"** or **"Block"** in the player info window or the guild info window. Blocking hides that nickname or guild name on your screen, and you can undo it under **"Settings → Account → Blocked"**. See Chapter 3 of the [Operation Policy](operation-policy-en) for the rules.
+
+### My account has been restricted
+
+The **"Account Restricted"** window shown when you log in tells you the reason and the period. If you disagree, email us within 15 days of the notice. See Chapter 9 of the [Operation Policy](operation-policy-en) for details.
+
+### How do I delete my account?
+
+Request it under **"Settings → Account → Delete Account"**. Logging in to the same account within 7 days cancels the request; after 7 days the account is deleted and cannot be restored. See [Account Deletion](account-deletion) for details.
+
 ## Terms & Privacy
 
 - [Terms of Service](terms-of-service-en)
 - [Privacy Policy](privacy-policy-en)
+- [Tiny Heroes Operation Policy](operation-policy-en)
 
 ---
 

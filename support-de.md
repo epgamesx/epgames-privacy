@@ -42,10 +42,53 @@ Kaufe **„Ad-free“** einmal im Shop, und es gilt dauerhaft. Nach Partien ersc
 
 Erstattungen für Käufe über den App Store oder Google Play richten sich nach den Erstattungsrichtlinien und -verfahren des jeweiligen Stores. Bitte beantrage die Erstattung beim Store. Näheres findest du in Artikel 18 (Widerruf und Erstattung) unserer [Nutzungsbedingungen](terms-of-service-de).
 
+## Kleine Helden – Häufige Fragen
+
+Bitte gib bei Anfragen auch deinen Nickname, deine **Spieler-ID** (unter „Optionen → Konto“ kopierbar) und den Store an, aus dem du das Spiel geladen hast (Google Play oder ONE store). Geht es um eine Zahlung, nenne bitte auch die Bestellnummer des Stores.
+
+### Wie spiele ich weiter oder wechsle auf ein anderes Gerät?
+
+Wenn du als Gast begonnen hast, verknüpfe unter **„Optionen → Konto → Konto verknüpfen“** ein Google-Konto. Tippe auf dem neuen Gerät im Anmeldebildschirm auf **„Mit Google anmelden“** und nutze dasselbe Google-Konto, um weiterzuspielen. Ein Google-Konto, das bereits mit einem anderen Spielkonto verknüpft ist, kann nicht verwendet werden.
+
+### Ich habe bezahlt, sehe den Artikel aber nicht
+
+Gekaufte Artikel werden an dein **„Postfach“** im Spiel gesendet. Hole sie dort ab, um sie zu nutzen.
+
+Ist der Artikel nicht im Postfach, schließe das Spiel vollständig und starte es neu. Das Spiel setzt eine noch nicht abgeschlossene Zahlungsprüfung dann fort. Fehlt er weiterhin, schreib uns eine E-Mail mit der Bestellnummer des Stores.
+
+### Ich habe Werbefrei gekauft, aber es wirkt nicht
+
+Sieh zuerst in deinem **„Postfach“** nach. **„Werbefrei“** gilt, sobald du es dort abgeholt hast.
+
+Hast du es bereits abgeholt und es wirkt nicht, tippe auf **„Optionen → Konto → Käufe wiederherstellen“**. Du musst mit dem Store-Konto angemeldet sein, mit dem du gekauft hast. Nur Werbefrei lässt sich auf diesem Weg wiederherstellen.
+
+### Wie bekomme ich eine Erstattung?
+
+Bitte beantrage die Erstattung bei dem Store, in dem du gekauft hast. Ob und wann erstattet wird, entscheidet der Store.
+
+Nach einer Erstattung werden die Artikel aus dieser Zahlung im Spiel zurückgenommen; bereits Verbrauchtes kann als „Rückgabe-Diamanten“ stehen bleiben. Näheres findest du in Kapitel 7 der [Betriebsrichtlinien](operation-policy-de).
+
+### Wo gebe ich einen Gutschein ein?
+
+Gib den Code unter **„Optionen → Konto → Coupon eingeben“** ein, und die Belohnung wird an dein **„Postfach“** gesendet. Abgelaufene oder bereits verwendete Gutscheine können nicht verwendet werden.
+
+### Wie melde oder blockiere ich Spieler oder Gilden?
+
+Tippe im Fenster mit den Spielerinfos oder im Fenster „Gildeninfo“ auf **„Melden“** oder **„Blockieren“**. Beim Blockieren wird der Nickname oder Gildenname auf deinem Bildschirm ausgeblendet; aufheben kannst du das unter **„Optionen → Konto → Blockierliste“**. Die Regeln findest du in Kapitel 3 der [Betriebsrichtlinien](operation-policy-de).
+
+### Mein Konto wurde gesperrt
+
+Das Fenster **„Konto gesperrt“**, das bei der Anmeldung erscheint, nennt Grund und Dauer. Wenn du nicht einverstanden bist, schreib uns innerhalb von 15 Tagen ab Erhalt der Mitteilung eine E-Mail. Näheres findest du in Kapitel 9 der [Betriebsrichtlinien](operation-policy-de).
+
+### Wie lösche ich mein Konto?
+
+Beantrage die Löschung unter **„Optionen → Konto → Konto löschen“**. Meldest du dich innerhalb von 7 Tagen wieder mit demselben Konto an, wird der Antrag aufgehoben; nach Ablauf von 7 Tagen wird das Konto gelöscht und kann nicht wiederhergestellt werden. Näheres findest du unter [Kontolöschung](account-deletion).
+
 ## Nutzungsbedingungen · Datenschutz
 
 - [Nutzungsbedingungen](terms-of-service-de)
 - [Datenschutzerklärung](privacy-policy-de)
+- [Betriebsrichtlinien für Kleine Helden](operation-policy-de)
 
 ---
 

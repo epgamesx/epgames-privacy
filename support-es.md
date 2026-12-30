@@ -42,10 +42,53 @@ Compra **«Ad-free»** una sola vez en la Tienda y se aplicará para siempre. Ya
 
 Los reembolsos de compras realizadas en App Store o Google Play se rigen por la política y el procedimiento de reembolso de esa tienda. Solicita el reembolso a la tienda correspondiente. Para más información, consulta el artículo 18 (Desistimiento y reembolsos) de nuestros [Términos del servicio](terms-of-service-es).
 
+## Preguntas frecuentes de Tiny Heroes
+
+Cuando nos escribas, incluye tu apodo, tu **ID de jugador** (puedes copiarlo en «Ajustes → Cuenta») y la tienda desde la que descargaste el juego (Google Play o ONE store). Si se trata de un pago, incluye también el número de pedido de la tienda.
+
+### Quiero continuar mi progreso o pasarlo a otro dispositivo
+
+Si empezaste como invitado, vincula una cuenta de Google en **«Ajustes → Cuenta → Vincular cuenta»**. En el dispositivo nuevo, pulsa **«Iniciar sesión con Google»** en la pantalla de inicio de sesión y usa la misma cuenta de Google para continuar. No se puede usar una cuenta de Google que ya esté vinculada a otra cuenta del juego.
+
+### He pagado, pero no veo mi artículo
+
+Los artículos que compras se envían a tu **«Correo»** dentro del juego. Recíbelos allí para poder usarlos.
+
+Si no está en el correo, cierra el juego por completo y vuelve a abrirlo. El juego continuará con la comprobación del pago que quedó pendiente. Si sigue sin aparecer, escríbenos por correo electrónico con el número de pedido de la tienda.
+
+### Compré Sin anuncios, pero no funciona
+
+Mira primero en tu **«Correo»**. **«Sin anuncios»** se activa cuando lo recibes allí.
+
+Si ya lo recibiste y no funciona, pulsa **«Ajustes → Cuenta → Restaurar compras»**. Debes haber iniciado sesión con la cuenta de la tienda con la que compraste. Sin anuncios es el único artículo que se puede restaurar así.
+
+### Quiero un reembolso
+
+Solicita el reembolso a la tienda donde compraste. La tienda decide si se concede y cuándo.
+
+Tras un reembolso, los artículos de ese pago se retiran en el juego, y lo que ya hayas usado puede quedar como «Diamantes por devolver». Más información en el capítulo 7 de la [Política de funcionamiento](operation-policy-es).
+
+### ¿Dónde introduzco un cupón?
+
+Introduce el código en **«Ajustes → Cuenta → Ingresar cupón»** y la recompensa llegará a tu **«Correo»**. Los cupones caducados o ya usados no se pueden usar.
+
+### Quiero reportar o bloquear a un jugador o gremio
+
+Pulsa **«Reportar»** o **«Bloquear»** en la ventana de información del jugador o del gremio. Al bloquear, ese apodo o nombre de gremio deja de mostrarse en tu pantalla; puedes deshacerlo en **«Ajustes → Cuenta → Bloqueados»**. Consulta las normas en el capítulo 3 de la [Política de funcionamiento](operation-policy-es).
+
+### Mi cuenta está restringida
+
+La ventana **«Cuenta restringida»** que aparece al iniciar sesión muestra el motivo y la duración. Si no estás de acuerdo, escríbenos por correo electrónico dentro de los 15 días siguientes a la notificación. Más información en el capítulo 9 de la [Política de funcionamiento](operation-policy-es).
+
+### Quiero eliminar mi cuenta
+
+Solicítalo en **«Ajustes → Cuenta → Eliminar cuenta»**. Si vuelves a iniciar sesión con la misma cuenta dentro de los 7 días siguientes, la solicitud se cancela; pasados 7 días, la cuenta se elimina y no se puede recuperar. Más información en [Eliminación de la cuenta](account-deletion).
+
 ## Términos · Privacidad
 
 - [Términos del servicio](terms-of-service-es)
 - [Política de privacidad](privacy-policy-es)
+- [Política de funcionamiento de Tiny Heroes](operation-policy-es)
 
 ---
 
