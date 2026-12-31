@@ -23,7 +23,7 @@ These Terms set out the rights and obligations between EP Games (Representative:
 7. "Paid Content" means Content you buy by paying through an App Store.
 8. "Game Money" means virtual currency that can be used within the Service to obtain Content or progress in the game.
 9. "Event Currency" means Game Money and items given to you free of charge under the Company's policies, such as event rewards and maintenance compensation.
-10. "App Store" means an open-market operator such as Google Play or the App Store through which the Service is installed and paid for.
+10. "App Store" means an open-market operator such as Google Play, the App Store or ONE store through which the Service is installed and paid for.
 11. "Posts" means text, images, videos, links and other information you post within the Service.
 12. "Termination" means ending the service agreement between you and the Company, for example by deleting your account.
 
@@ -43,7 +43,7 @@ These Terms set out the rights and obligations between EP Games (Representative:
 
 ### Article 4 (Other Rules)
 
-(1) The Company may have a separate Operation Policy or usage guide for individual games or Paid Content, which applies together with these Terms. If they conflict, these Terms prevail.
+(1) The Company may have a separate Operation Policy or usage guide for individual games or Paid Content, which applies together with these Terms. If they conflict, these Terms prevail. Operation Policy by game: [Tiny Heroes](operation-policy-en)
 
 (2) Matters not covered by these Terms are governed by applicable law and commercial practice.
 
@@ -53,7 +53,7 @@ These Terms set out the rights and obligations between EP Games (Representative:
 
 (1) The service agreement is formed when a person who wishes to use the Service agrees to these Terms and installs and launches the Service or completes account linking. You become a Member once the Company accepts this.
 
-(2) You agree to these Terms by selecting "Agree" when you first launch the Service.
+(2) You agree to these Terms by selecting the required items on the consent screen shown when you first launch the Service and pressing the button that completes your consent.
 
 (3) Anyone under the age set by the law of the country where they live (14 in the Republic of Korea) may use the Service only with the consent of a parent or legal guardian. The Company may put in place a procedure to confirm this. Examples of that age: 16 — Germany, the Netherlands, Ireland, Poland, Hungary, Romania, Croatia, Luxembourg, Slovakia, Liechtenstein / 15 — France, Czechia, Greece, Slovenia / 18 — Indonesia, Malaysia, India, Colombia / 20 — Thailand. In any other country, the age set by that country's law applies.
 
@@ -145,7 +145,7 @@ These Terms set out the rights and obligations between EP Games (Representative:
 
 (2) In unavoidable cases such as natural disasters, national emergencies, power outages, facility failures, traffic surges or urgent security issues, the Company may suspend the Service without prior notice. In that case it will announce the reason and duration afterwards.
 
-(3) If the Service is interrupted or fails, without prior notice and for reasons attributable to the Company, for a total of 4 hours or more in a day, the Company will compensate holders of time-limited Paid Content by extending it by three times the interruption time. If announced maintenance runs 10 hours or more beyond the announced time, the Company will extend it by the excess time.
+(3) If the Service is interrupted or fails, without prior notice and for reasons attributable to the Company, for a total of 4 hours or more in a day, the Company will compensate holders of time-limited Paid Content by extending it by three times the interruption time. If announced maintenance runs 10 hours or more beyond the announced time, the Company will extend it by the excess time. For content whose term is difficult to extend, the Company may instead compensate by granting Game Money or Content equivalent in value to the extension.
 
 ### Article 13 (Changes to and End of the Service)
 
@@ -226,7 +226,10 @@ The Company keeps your game usage records, logs and data while you use the Servi
 
 (7) If you were overcharged, the Company will refund the full amount by the same method used for payment. If the overcharge was caused by you, you may be asked to bear the reasonable cost of the refund.
 
-(8) If your use is restricted or your service agreement is terminated for violating these Terms, your right to use the Paid Content you hold ends and the Company will not return the purchase price.
+(8) If your use is restricted or your service agreement is terminated for violating these Terms, the Paid Content you hold is handled as follows.
+
+1. Suspension for a fixed period: your Paid Content does not end, and you may use it again once the suspension is over. However, the term of time-limited Paid Content continues to run during the suspension, and the Company will not extend it.
+2. Permanent suspension or termination of the service agreement: your right to use the Paid Content ends and the Company will not return the purchase price, except where applicable law provides otherwise.
 
 ### Article 18-2 (Take-back and Diamonds to Return upon Payment Cancellation or Refund)
 
@@ -256,7 +259,7 @@ The Company keeps your game usage records, logs and data while you use the Servi
 
 (10) Content that is bound to your account upon delivery and is hard to undo, such as characters (heroes, pets), and content that changes the state of your account, such as storage expansion, may be left in place. In that case the Company handles an amount corresponding to its value under paragraphs (5) to (8).
 
-(11) For content that grants a usage right, such as ad removal, passes, or time-based delivery products, the right is ended. Of the rewards already received under that right, Game Money is handled under paragraphs (1) and (5) to (8); rewards other than Game Money are taken back only to the extent they remain and are not counted toward Diamonds to Return. Benefits enjoyed before the right ended are not counted separately.
+(11) For content that grants a usage right, such as ad removal, passes, or time-based delivery products, the right is ended. Of the rewards already received under that right, Game Money is handled under paragraphs (1) and (5) to (8); rewards other than Game Money are taken back only to the extent they remain and are not counted toward Diamonds to Return. Benefits enjoyed before the right ended are not counted separately. However, notwithstanding paragraphs (5) and (6), Game Money already received from a time-based product that delivers Game Money daily may be recorded as Diamonds to Return in the amount received, without being taken back. That amount will not exceed the price of the product, and the exceptions in paragraphs (13) to (15) continue to apply.
 
 (12) Handling by product type is set out in the Operation Policy.
 
@@ -397,7 +400,7 @@ The Company keeps your game usage records, logs and data while you use the Servi
 
 ## Addendum
 
-These Terms take effect on November 6, 2026.
+These Terms take effect on January 12, 2027. The previous Terms are available [here](terms-of-service-en-20261106).
 
 #### Business information
 

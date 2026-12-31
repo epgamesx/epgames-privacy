@@ -16,7 +16,7 @@ EP Games 게임을 이용해 주셔서 감사합니다. 궁금한 점이나 불�
 
 - 게임 이름
 - 기기 이름과 운영체제 버전 (예: iPhone 15 · iOS 18, Galaxy S24 · Android 14)
-- 내려받은 스토어 (App Store · Google Play 등)
+- 내려받은 스토어 (App Store · Google Play · 원스토어 등)
 - 증상: 무엇을 하다가 어떤 문제가 생겼는지, 화면 캡처가 있으면 함께
 
 <a id="data-deletion"></a>

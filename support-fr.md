@@ -16,7 +16,7 @@ Pour que nous puissions examiner votre demande rapidement, merci de préciser :
 
 - Le nom du jeu
 - Le modèle de votre appareil et la version du système d'exploitation (ex. : iPhone 15 · iOS 18, Galaxy S24 · Android 14)
-- La boutique où vous avez téléchargé le jeu (App Store, Google Play, etc.)
+- La boutique où vous avez téléchargé le jeu (App Store, Google Play, ONE store, etc.)
 - Ce qui s'est passé : ce que vous faisiez et le problème rencontré, avec une capture d'écran si possible
 
 ## Questions fréquentes sur 조선맞고록 (Joseon Matgo)

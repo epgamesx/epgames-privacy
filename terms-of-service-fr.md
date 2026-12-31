@@ -23,7 +23,7 @@ Les présentes Conditions ont pour objet de définir les droits et obligations e
 7. « Contenu payant » : le Contenu que le Membre achète en payant via un Fournisseur de boutique d'applications.
 8. « Monnaie du jeu » : la monnaie virtuelle utilisée dans le Service pour acheter du Contenu payant ou progresser dans le jeu.
 9. « Récompenses d'événement » : la monnaie du jeu, les objets, etc. attribués gratuitement selon la politique de la Société, tels que les événements, les prix et les compensations de maintenance.
-10. « Fournisseur de boutique d'applications » : l'exploitant d'une plateforme de distribution, telle que Google Play ou l'App Store, permettant d'installer le Service et d'y effectuer des paiements.
+10. « Fournisseur de boutique d'applications » : l'exploitant d'une plateforme de distribution, telle que Google Play, l'App Store ou ONE store, permettant d'installer le Service et d'y effectuer des paiements.
 11. « Publication » : les informations, telles que textes, images, vidéos et liens, publiées par le Membre dans le Service.
 12. « Résiliation du contrat d'utilisation » : la fin du contrat d'utilisation conclu entre le Membre et la Société, telle que la suppression du compte.
 
@@ -43,7 +43,7 @@ Les présentes Conditions ont pour objet de définir les droits et obligations e
 
 ### Article 4 (Règles non prévues par les Conditions)
 
-(1) La Société peut établir séparément des règles de fonctionnement ou des guides d'utilisation pour chaque jeu ou Contenu payant, qui s'appliquent conjointement aux présentes Conditions. En cas de contradiction entre les présentes Conditions et les règles de fonctionnement, les présentes Conditions prévalent.
+(1) La Société peut établir séparément des règles de fonctionnement ou des guides d'utilisation pour chaque jeu ou Contenu payant, qui s'appliquent conjointement aux présentes Conditions. En cas de contradiction entre les présentes Conditions et les règles de fonctionnement, les présentes Conditions prévalent. Règles de fonctionnement de chaque jeu : [Tiny Heroes](operation-policy-fr)
 
 (2) Les points non prévus par les présentes Conditions sont régis par la législation applicable et les usages commerciaux.
 
@@ -53,7 +53,7 @@ Les présentes Conditions ont pour objet de définir les droits et obligations e
 
 (1) Le contrat d'utilisation est conclu lorsque la personne souhaitant utiliser le Service accepte les présentes Conditions et termine l'installation et le lancement du Service ou l'association du compte, et elle acquiert la qualité de Membre au moment où la Société l'accepte.
 
-(2) L'acceptation des Conditions s'effectue en sélectionnant le bouton « Accepter » lors du premier lancement du Service.
+(2) L'acceptation des Conditions s'effectue en sélectionnant les éléments obligatoires sur l'écran d'acceptation affiché lors du premier lancement du Service, puis en appuyant sur le bouton qui finalise l'acceptation.
 
 (3) Les personnes n'ayant pas atteint l'âge fixé par la loi de leur pays de résidence (14 ans en République de Corée) ne peuvent utiliser le Service qu'avec le consentement de leur représentant légal (parent ou tuteur), et la Société peut mettre en place une procédure pour le vérifier. Exemples de cet âge : 16 ans — Allemagne, Pays-Bas, Irlande, Pologne, Hongrie, Roumanie, Croatie, Luxembourg, Slovaquie, Liechtenstein / 15 ans — France, Tchéquie, Grèce, Slovénie / 18 ans — Indonésie, Malaisie, Inde, Colombie / 20 ans — Thaïlande. Dans les autres pays, l'âge fixé par la loi du pays concerné s'applique.
 
@@ -145,7 +145,7 @@ Les présentes Conditions ont pour objet de définir les droits et obligations e
 
 (2) En cas de circonstances inévitables, telles que catastrophes naturelles, urgences nationales, coupures de courant, pannes des installations du service, hausse soudaine de l'utilisation ou problèmes de sécurité urgents, la Société peut suspendre le Service sans annonce préalable et, dans ce cas, annonce ultérieurement le motif et la durée.
 
-(3) Si, pour une cause imputable à la Société, le Service est suspendu ou défaillant sans annonce préalable pendant 4 heures ou plus au total sur une journée, la Société indemnise uniquement le Contenu payant à durée limitée en prolongeant sa durée du triple du temps de suspension. Si une maintenance annoncée au préalable dépasse de 10 heures ou plus la durée annoncée, la Société prolonge la durée à hauteur du dépassement.
+(3) Si, pour une cause imputable à la Société, le Service est suspendu ou défaillant sans annonce préalable pendant 4 heures ou plus au total sur une journée, la Société indemnise uniquement le Contenu payant à durée limitée en prolongeant sa durée du triple du temps de suspension. Si une maintenance annoncée au préalable dépasse de 10 heures ou plus la durée annoncée, la Société prolonge la durée à hauteur du dépassement. Pour le Contenu dont la durée est difficile à prolonger, la Société peut indemniser en attribuant de la monnaie du jeu ou du Contenu d'une valeur équivalente à la durée à prolonger.
 
 ### Article 13 (Modification et fin du Service)
 
@@ -226,7 +226,10 @@ Pendant que le Membre utilise le Service, la Société conserve son historique d
 
 (7) En cas de paiement en trop ou erroné, la Société rembourse l'intégralité du montant par le même moyen de paiement. Toutefois, si le paiement en trop ou erroné résulte d'une cause imputable au Membre, celui-ci peut devoir supporter les frais de remboursement dans une mesure raisonnable.
 
-(8) Si l'utilisation du Membre est restreinte ou si son contrat d'utilisation est résilié pour violation des présentes Conditions, son droit d'utilisation du Contenu payant qu'il détient prend fin et la Société ne rembourse pas le prix d'achat.
+(8) Si l'utilisation du Membre est restreinte ou si son contrat d'utilisation est résilié pour violation des présentes Conditions, le Contenu payant qu'il détient est traité comme suit.
+
+1. Suspension à durée déterminée : le Contenu payant ne prend pas fin et peut être utilisé de nouveau une fois la suspension terminée. Toutefois, la durée d'utilisation du Contenu payant à durée limitée continue de s'écouler pendant la suspension et la Société ne la prolonge pas.
+2. Suspension définitive ou résiliation du contrat d'utilisation : le droit d'utilisation du Contenu payant prend fin et la Société ne rembourse pas le prix d'achat. Toutefois, si la législation applicable en dispose autrement, celle-ci s'applique.
 
 ### Article 18 bis (Récupération et Diamants à rendre en cas d'annulation de paiement ou de remboursement)
 
@@ -256,7 +259,7 @@ Pendant que le Membre utilise le Service, la Société conserve son historique d
 
 (10) Le Contenu qui est lié au compte dès sa réception et difficile à annuler, comme les personnages (Héros, Familiers, etc.), ainsi que le Contenu qui modifie l'état du compte, comme l'extension de l'inventaire, peuvent ne pas être récupérés. Dans ce cas, la Société traite la quantité correspondant à leur valeur conformément aux alinéas (5) à (8).
 
-(11) Pour le Contenu qui confère un droit d'utilisation, comme la suppression des publicités, les passes et les produits à attribution périodique, ce droit prend fin. Parmi les récompenses déjà reçues au titre de ce droit, la monnaie du jeu est traitée conformément à l'alinéa (1) et aux alinéas (5) à (8), et les récompenses autres que la monnaie du jeu ne sont récupérées que dans la mesure où elles subsistent, sans conversion en Diamants à rendre. Les avantages reçus avant la fin du droit ne sont pas calculés séparément.
+(11) Pour le Contenu qui confère un droit d'utilisation, comme la suppression des publicités, les passes et les produits à attribution périodique, ce droit prend fin. Parmi les récompenses déjà reçues au titre de ce droit, la monnaie du jeu est traitée conformément à l'alinéa (1) et aux alinéas (5) à (8), et les récompenses autres que la monnaie du jeu ne sont récupérées que dans la mesure où elles subsistent, sans conversion en Diamants à rendre. Les avantages reçus avant la fin du droit ne sont pas calculés séparément. Toutefois, la monnaie du jeu déjà reçue au titre d'un produit à durée limitée attribuant chaque jour de la monnaie du jeu peut, nonobstant les alinéas (5) et (6), ne pas être récupérée et être enregistrée comme Diamants à rendre à hauteur de la quantité reçue. Cette quantité ne dépasse pas le prix du produit, et les exceptions prévues aux alinéas (13) à (15) restent applicables.
 
 (12) Les critères de traitement par type de produit sont définis dans les règles de fonctionnement.
 
@@ -397,7 +400,7 @@ Pendant que le Membre utilise le Service, la Société conserve son historique d
 
 ## Disposition complémentaire
 
-Les présentes Conditions entrent en vigueur le 6 novembre 2026.
+Les présentes Conditions entrent en vigueur le 12 janvier 2027. Les Conditions précédentes sont consultables [ici](terms-of-service-fr-20261106).
 
 #### Informations sur l'entreprise
 

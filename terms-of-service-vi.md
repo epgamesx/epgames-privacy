@@ -23,7 +23,7 @@
 7. "Nội dung trả phí": Nội dung mà Thành viên mua bằng cách thanh toán qua Nhà cung cấp kho ứng dụng.
 8. "Tiền tệ trong trò chơi": tiền tệ ảo dùng trong Dịch vụ để mua Nội dung trả phí hoặc tiến triển trò chơi.
 9. "Phần thưởng sự kiện": tiền tệ trong trò chơi, vật phẩm, v.v. được trao miễn phí theo chính sách của Công ty như sự kiện, giải thưởng, bồi thường bảo trì.
-10. "Nhà cung cấp kho ứng dụng": đơn vị vận hành chợ ứng dụng như Google Play, App Store, cho phép cài đặt và thanh toán Dịch vụ.
+10. "Nhà cung cấp kho ứng dụng": đơn vị vận hành chợ ứng dụng như Google Play, App Store, ONE store, cho phép cài đặt và thanh toán Dịch vụ.
 11. "Bài đăng": thông tin như văn bản, hình ảnh, video, liên kết mà Thành viên đăng trong Dịch vụ.
 12. "Chấm dứt hợp đồng sử dụng": việc kết thúc hợp đồng sử dụng mà Thành viên đã giao kết với Công ty, chẳng hạn như xóa tài khoản.
 
@@ -43,7 +43,7 @@
 
 ### Điều 4 (Quy định ngoài Điều khoản)
 
-(1) Công ty có thể ban hành riêng chính sách vận hành hoặc hướng dẫn sử dụng cho từng trò chơi hoặc Nội dung trả phí, được áp dụng cùng với Điều khoản này. Nếu Điều khoản này mâu thuẫn với chính sách vận hành, Điều khoản này được ưu tiên áp dụng.
+(1) Công ty có thể ban hành riêng chính sách vận hành hoặc hướng dẫn sử dụng cho từng trò chơi hoặc Nội dung trả phí, được áp dụng cùng với Điều khoản này. Nếu Điều khoản này mâu thuẫn với chính sách vận hành, Điều khoản này được ưu tiên áp dụng. Chính sách vận hành của từng trò chơi: [Tiny Heroes](operation-policy-vi)
 
 (2) Các vấn đề không được quy định trong Điều khoản này tuân theo pháp luật liên quan và tập quán thương mại.
 
@@ -53,7 +53,7 @@
 
 (1) Hợp đồng sử dụng được giao kết khi người muốn sử dụng Dịch vụ đồng ý với Điều khoản này và hoàn tất việc cài đặt · khởi chạy Dịch vụ hoặc liên kết tài khoản, và người đó có tư cách Thành viên kể từ thời điểm Công ty chấp thuận.
 
-(2) Việc đồng ý với Điều khoản được thực hiện bằng cách chọn nút "Đồng ý" khi khởi chạy Dịch vụ lần đầu.
+(2) Việc đồng ý với Điều khoản được thực hiện bằng cách chọn các mục bắt buộc trên màn hình đồng ý hiển thị khi khởi chạy Dịch vụ lần đầu và nhấn nút hoàn tất việc đồng ý.
 
 (3) Người chưa đủ độ tuổi do pháp luật của quốc gia nơi mình cư trú quy định (Đại Hàn Dân Quốc: 14 tuổi) chỉ được sử dụng Dịch vụ khi có sự đồng ý của người đại diện theo pháp luật (cha mẹ hoặc người giám hộ), và Công ty có thể đặt ra thủ tục để xác nhận điều này. Ví dụ về độ tuổi này: 16 tuổi — Đức, Hà Lan, Ireland, Ba Lan, Hungary, Romania, Croatia, Luxembourg, Slovakia, Liechtenstein / 15 tuổi — Pháp, Séc, Hy Lạp, Slovenia / 18 tuổi — Indonesia, Malaysia, Ấn Độ, Colombia / 20 tuổi — Thái Lan. Đối với các quốc gia khác, áp dụng độ tuổi do pháp luật của quốc gia đó quy định.
 
@@ -145,7 +145,7 @@
 
 (2) Trong trường hợp bất khả kháng như thiên tai, tình trạng khẩn cấp quốc gia, mất điện, sự cố thiết bị cung cấp dịch vụ, lượng truy cập tăng đột biến, vấn đề bảo mật khẩn cấp, Công ty có thể tạm ngừng Dịch vụ mà không cần thông báo trước, và trong trường hợp này sẽ thông báo lý do và thời gian sau đó.
 
-(3) Nếu Dịch vụ bị ngừng hoặc gặp sự cố mà không có thông báo trước với tổng thời gian từ 4 giờ trở lên trong 1 ngày do lỗi của Công ty, Công ty chỉ bồi thường cho Nội dung trả phí có thời hạn bằng cách gia hạn gấp 3 lần thời gian bị ngừng. Nếu đợt bảo trì đã thông báo trước vượt quá thời gian thông báo từ 10 giờ trở lên, Công ty gia hạn thêm đúng bằng thời gian vượt quá.
+(3) Nếu Dịch vụ bị ngừng hoặc gặp sự cố mà không có thông báo trước với tổng thời gian từ 4 giờ trở lên trong 1 ngày do lỗi của Công ty, Công ty chỉ bồi thường cho Nội dung trả phí có thời hạn bằng cách gia hạn gấp 3 lần thời gian bị ngừng. Nếu đợt bảo trì đã thông báo trước vượt quá thời gian thông báo từ 10 giờ trở lên, Công ty gia hạn thêm đúng bằng thời gian vượt quá. Đối với Nội dung khó gia hạn, Công ty có thể bồi thường bằng cách trao tiền tệ trong trò chơi hoặc Nội dung có giá trị tương đương với thời gian phải gia hạn.
 
 ### Điều 13 (Thay đổi và chấm dứt Dịch vụ)
 
@@ -226,7 +226,10 @@ Trong thời gian Thành viên sử dụng Dịch vụ, Công ty lưu trữ lị
 
 (7) Trường hợp thanh toán thừa hoặc nhầm, Công ty sẽ hoàn lại toàn bộ số tiền bằng cùng phương thức thanh toán. Tuy nhiên, nếu thanh toán thừa hoặc nhầm do lỗi của Thành viên, Thành viên có thể phải chịu chi phí hoàn tiền trong phạm vi hợp lý.
 
-(8) Nếu Thành viên bị hạn chế sử dụng hoặc bị chấm dứt hợp đồng sử dụng do vi phạm Điều khoản này, quyền sử dụng Nội dung trả phí mà Thành viên sở hữu sẽ chấm dứt và Công ty không hoàn lại tiền mua.
+(8) Nếu Thành viên bị hạn chế sử dụng hoặc bị chấm dứt hợp đồng sử dụng do vi phạm Điều khoản này, Nội dung trả phí mà Thành viên sở hữu được xử lý như sau.
+
+1. Đình chỉ sử dụng có thời hạn: Nội dung trả phí không bị chấm dứt và có thể sử dụng lại khi hết thời gian đình chỉ. Tuy nhiên, thời hạn sử dụng của Nội dung trả phí có thời hạn vẫn tiếp tục trôi qua trong thời gian đình chỉ và Công ty không gia hạn thời hạn đó.
+2. Đình chỉ vĩnh viễn hoặc chấm dứt hợp đồng sử dụng: quyền sử dụng Nội dung trả phí sẽ chấm dứt và Công ty không hoàn lại tiền mua. Tuy nhiên, nếu pháp luật liên quan có quy định khác thì áp dụng quy định đó.
 
 ### Điều 18-2 (Thu hồi và Kim cương phải trả do hủy thanh toán · hoàn tiền)
 
@@ -256,7 +259,7 @@ Trong thời gian Thành viên sử dụng Dịch vụ, Công ty lưu trữ lị
 
 (10) Nội dung gắn với tài khoản ngay khi nhận và khó khôi phục như nhân vật (Tướng · Linh thú, v.v.), và Nội dung làm thay đổi trạng thái tài khoản như mở rộng túi đồ, có thể không bị thu hồi. Trong trường hợp này, Công ty xử lý số lượng tương đương giá trị đó theo khoản (5) đến khoản (8).
 
-(11) Đối với Nội dung cấp quyền sử dụng như xóa quảng cáo · thẻ thông hành · sản phẩm trao định kỳ, quyền đó sẽ chấm dứt. Trong số phần thưởng đã nhận theo quyền đó, tiền tệ trong trò chơi được xử lý theo khoản (1) và khoản (5) đến khoản (8), còn phần thưởng không phải tiền tệ trong trò chơi chỉ bị thu hồi trong phạm vi còn lại và không quy đổi thành Kim cương phải trả. Lợi ích nhận được trước khi quyền chấm dứt không bị tính riêng.
+(11) Đối với Nội dung cấp quyền sử dụng như xóa quảng cáo · thẻ thông hành · sản phẩm trao định kỳ, quyền đó sẽ chấm dứt. Trong số phần thưởng đã nhận theo quyền đó, tiền tệ trong trò chơi được xử lý theo khoản (1) và khoản (5) đến khoản (8), còn phần thưởng không phải tiền tệ trong trò chơi chỉ bị thu hồi trong phạm vi còn lại và không quy đổi thành Kim cương phải trả. Lợi ích nhận được trước khi quyền chấm dứt không bị tính riêng. Tuy nhiên, đối với tiền tệ trong trò chơi đã nhận từ sản phẩm có thời hạn trao tiền tệ trong trò chơi hằng ngày, bất kể khoản (5) và khoản (6), Công ty có thể không thu hồi mà ghi nhận số lượng đã nhận là Kim cương phải trả. Số lượng này không vượt quá giá của sản phẩm đó, và các ngoại lệ tại khoản (13) đến khoản (15) vẫn được áp dụng.
 
 (12) Tiêu chí xử lý theo loại sản phẩm được quy định trong chính sách vận hành.
 
@@ -397,7 +400,7 @@ Trong thời gian Thành viên sử dụng Dịch vụ, Công ty lưu trữ lị
 
 ## Điều khoản bổ sung
 
-Điều khoản này có hiệu lực từ ngày 6 tháng 11 năm 2026.
+Điều khoản này có hiệu lực từ ngày 12 tháng 1 năm 2027. Có thể xem Điều khoản trước đây [tại đây](terms-of-service-vi-20261106).
 
 #### Thông tin doanh nghiệp
 

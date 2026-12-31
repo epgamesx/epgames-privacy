@@ -23,7 +23,7 @@ Diese Nutzungsbedingungen regeln die Rechte und Pflichten zwischen EP Games (이
 7. „Kostenpflichtige Inhalte“ bezeichnet Inhalte, die das Mitglied gegen Zahlung über einen App-Store-Betreiber kauft.
 8. „Spielwährung“ bezeichnet eine virtuelle Währung, die im Dienst zum Kauf kostenpflichtiger Inhalte oder für den Spielfortschritt verwendet werden kann.
 9. „Event-Währung“ bezeichnet Spielwährung und Gegenstände, die dem Mitglied nach den Richtlinien des Unternehmens unentgeltlich gewährt werden, etwa im Rahmen von Events, Belohnungen oder Wartungsentschädigungen.
-10. „App-Store-Betreiber“ bezeichnet Betreiber offener Marktplätze wie Google Play und den App Store, über die der Dienst installiert und bezahlt werden kann.
+10. „App-Store-Betreiber“ bezeichnet Betreiber offener Marktplätze wie Google Play, den App Store und ONE store, über die der Dienst installiert und bezahlt werden kann.
 11. „Beiträge“ bezeichnet Informationen wie Texte, Bilder, Videos und Links, die das Mitglied im Dienst veröffentlicht.
 12. „Beendigung des Nutzungsvertrags“ bezeichnet die Beendigung des zwischen dem Mitglied und dem Unternehmen geschlossenen Nutzungsvertrags, etwa durch Löschung des Kontos.
 
@@ -43,7 +43,7 @@ Diese Nutzungsbedingungen regeln die Rechte und Pflichten zwischen EP Games (이
 
 ### Artikel 4 (Regelungen außerhalb der Nutzungsbedingungen)
 
-(1) Das Unternehmen kann für einzelne Spiele oder kostenpflichtige Inhalte gesonderte Betriebsrichtlinien oder Nutzungshinweise festlegen, die zusammen mit diesen Nutzungsbedingungen gelten. Bei Widersprüchen zwischen diesen Nutzungsbedingungen und den Betriebsrichtlinien haben diese Nutzungsbedingungen Vorrang.
+(1) Das Unternehmen kann für einzelne Spiele oder kostenpflichtige Inhalte gesonderte Betriebsrichtlinien oder Nutzungshinweise festlegen, die zusammen mit diesen Nutzungsbedingungen gelten. Bei Widersprüchen zwischen diesen Nutzungsbedingungen und den Betriebsrichtlinien haben diese Nutzungsbedingungen Vorrang. Betriebsrichtlinien der einzelnen Spiele: [Kleine Helden](operation-policy-de)
 
 (2) Für Angelegenheiten, die in diesen Nutzungsbedingungen nicht geregelt sind, gelten die einschlägigen Gesetze und Handelsbräuche.
 
@@ -53,7 +53,7 @@ Diese Nutzungsbedingungen regeln die Rechte und Pflichten zwischen EP Games (이
 
 (1) Der Nutzungsvertrag kommt zustande, wenn eine Person, die den Dienst nutzen möchte, diesen Nutzungsbedingungen zustimmt und den Dienst installiert · startet oder die Kontoverknüpfung abschließt; die Mitgliedschaft beginnt mit der Annahme durch das Unternehmen.
 
-(2) Die Zustimmung zu den Nutzungsbedingungen erfolgt durch Auswahl der Schaltfläche „Zustimmen“ beim ersten Start des Dienstes.
+(2) Die Zustimmung zu den Nutzungsbedingungen erfolgt, indem auf dem Zustimmungsbildschirm, der beim ersten Start des Dienstes erscheint, die erforderlichen Punkte ausgewählt werden und die Schaltfläche zum Abschluss der Zustimmung gedrückt wird.
 
 (3) Personen, die das nach dem Recht ihres Wohnsitzstaates maßgebliche Alter (in der Republik Korea 14 Jahre) noch nicht erreicht haben, dürfen den Dienst nur mit Zustimmung ihres gesetzlichen Vertreters (Erziehungsberechtigten) nutzen; das Unternehmen kann ein Verfahren zur Überprüfung vorsehen. Beispiele für dieses Alter: 16 Jahre — Deutschland, Niederlande, Irland, Polen, Ungarn, Rumänien, Kroatien, Luxemburg, Slowakei, Liechtenstein / 15 Jahre — Frankreich, Tschechien, Griechenland, Slowenien / 18 Jahre — Indonesien, Malaysia, Indien, Kolumbien / 20 Jahre — Thailand. In allen anderen Staaten gilt das nach dem dortigen Recht maßgebliche Alter.
 
@@ -145,7 +145,7 @@ Diese Nutzungsbedingungen regeln die Rechte und Pflichten zwischen EP Games (이
 
 (2) Liegen unvermeidbare Gründe vor, wie Naturkatastrophen, nationaler Notstand, Stromausfall, Störungen der Dienstanlagen, Nutzungsspitzen oder dringende Sicherheitsprobleme, kann das Unternehmen den Dienst ohne vorherige Ankündigung unterbrechen und gibt in diesem Fall den Grund und die Dauer nachträglich bekannt.
 
-(3) Wird der Dienst aus vom Unternehmen zu vertretenden Gründen ohne vorherige Ankündigung an einem Tag insgesamt 4 Stunden oder länger unterbrochen oder gestört, entschädigt das Unternehmen ausschließlich bei zeitlich befristeten kostenpflichtigen Inhalten durch Verlängerung um das Dreifache der Unterbrechungszeit. Überschreitet eine vorher angekündigte Wartung die angekündigte Zeit um 10 Stunden oder mehr, wird um die überschrittene Zeit verlängert.
+(3) Wird der Dienst aus vom Unternehmen zu vertretenden Gründen ohne vorherige Ankündigung an einem Tag insgesamt 4 Stunden oder länger unterbrochen oder gestört, entschädigt das Unternehmen ausschließlich bei zeitlich befristeten kostenpflichtigen Inhalten durch Verlängerung um das Dreifache der Unterbrechungszeit. Überschreitet eine vorher angekündigte Wartung die angekündigte Zeit um 10 Stunden oder mehr, wird um die überschrittene Zeit verlängert. Bei Inhalten, deren Laufzeit sich nur schwer verlängern lässt, kann das Unternehmen die Entschädigung stattdessen durch Gewährung von Spielwährung oder Inhalten leisten, die dem Wert der Verlängerung entsprechen.
 
 ### Artikel 13 (Änderung und Einstellung des Dienstes)
 
@@ -226,7 +226,10 @@ Solange das Mitglied den Dienst nutzt, speichert das Unternehmen dessen Spielver
 
 (7) Bei Überzahlungen oder irrtümlichen Zahlungen erstattet das Unternehmen den vollen Betrag über dasselbe Zahlungsmittel. Ist die Überzahlung vom Mitglied zu vertreten, können die Kosten der Erstattung in angemessenem Umfang vom Mitglied getragen werden.
 
-(8) Wird gegen das Mitglied wegen Verstoßes gegen diese Nutzungsbedingungen eine Nutzungsbeschränkung oder die Beendigung des Nutzungsvertrags verhängt, erlöschen seine Nutzungsrechte an kostenpflichtigen Inhalten, und das Unternehmen erstattet den Kaufpreis nicht.
+(8) Wird gegen das Mitglied wegen Verstoßes gegen diese Nutzungsbedingungen eine Nutzungsbeschränkung oder die Beendigung des Nutzungsvertrags verhängt, werden seine kostenpflichtigen Inhalte wie folgt behandelt.
+
+1. Befristete Sperrung: Die kostenpflichtigen Inhalte erlöschen nicht und können nach Ende der Sperrung wieder genutzt werden. Die Nutzungsdauer zeitlich befristeter kostenpflichtiger Inhalte läuft jedoch auch während der Sperrung weiter, und das Unternehmen verlängert sie nicht.
+2. Dauerhafte Sperrung oder Beendigung des Nutzungsvertrags: Die Nutzungsrechte an kostenpflichtigen Inhalten erlöschen, und das Unternehmen erstattet den Kaufpreis nicht. Sehen die einschlägigen Gesetze etwas anderes vor, gelten jedoch diese.
 
 ### Artikel 18-2 (Rücknahme und Rückgabe-Diamanten bei Zahlungsstornierung · Erstattung)
 
@@ -256,7 +259,7 @@ Solange das Mitglied den Dienst nutzt, speichert das Unternehmen dessen Spielver
 
 (10) Inhalte wie Charaktere (Helden · Begleiter usw.), die mit der Gewährung dem Konto zugeordnet werden und schwer rückgängig zu machen sind, sowie Inhalte, die den Kontostatus ändern, wie die Erweiterung des Lagerplatzes, müssen nicht zurückgenommen werden; in diesem Fall behandelt das Unternehmen die ihrem Wert entsprechende Menge nach den Absätzen (5) bis (8).
 
-(11) Bei Inhalten, die ein Nutzungsrecht gewähren, wie Werbefreiheit · Pässe · befristete Gewährungsprodukte, wird dieses Recht beendet. Von den aufgrund dieses Rechts bereits erhaltenen Belohnungen wird Spielwährung nach Absatz (1) und den Absätzen (5) bis (8) behandelt; andere Belohnungen als Spielwährung werden nur im noch vorhandenen Umfang zurückgenommen und nicht in Rückgabe-Diamanten umgerechnet. Vorteile, die vor Beendigung des Rechts genossen wurden, werden nicht gesondert angerechnet.
+(11) Bei Inhalten, die ein Nutzungsrecht gewähren, wie Werbefreiheit · Pässe · befristete Gewährungsprodukte, wird dieses Recht beendet. Von den aufgrund dieses Rechts bereits erhaltenen Belohnungen wird Spielwährung nach Absatz (1) und den Absätzen (5) bis (8) behandelt; andere Belohnungen als Spielwährung werden nur im noch vorhandenen Umfang zurückgenommen und nicht in Rückgabe-Diamanten umgerechnet. Vorteile, die vor Beendigung des Rechts genossen wurden, werden nicht gesondert angerechnet. Spielwährung, die aus einem befristeten Produkt mit täglicher Gewährung von Spielwährung bereits erhalten wurde, kann jedoch ungeachtet der Absätze (5) und (6) ohne Rücknahme in der erhaltenen Menge als Rückgabe-Diamanten erfasst werden. Diese Menge übersteigt den Preis des Produkts nicht, und die Ausnahmen der Absätze (13) bis (15) gelten unverändert.
 
 (12) Die Maßstäbe für die Behandlung je Produktart werden in den Betriebsrichtlinien festgelegt.
 
@@ -397,7 +400,7 @@ Solange das Mitglied den Dienst nutzt, speichert das Unternehmen dessen Spielver
 
 ## Zusatzbestimmung
 
-Diese Nutzungsbedingungen treten am 6. November 2026 in Kraft.
+Diese Nutzungsbedingungen treten am 12. Januar 2027 in Kraft. Die vorherigen Nutzungsbedingungen sind [hier](terms-of-service-de-20261106) einsehbar.
 
 #### Angaben zum Unternehmen
 

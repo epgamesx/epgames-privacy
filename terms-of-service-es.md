@@ -23,7 +23,7 @@ Estos Términos tienen por objeto establecer los derechos y obligaciones entre E
 7. "Contenido de pago": el Contenido que el Miembro compra pagando a través de un Proveedor de tienda de aplicaciones.
 8. "Moneda del juego": la moneda virtual utilizada en el Servicio para comprar Contenido de pago o avanzar en el juego.
 9. "Recompensas de eventos": la moneda del juego, los objetos, etc. que se entregan sin contraprestación según la política de la Empresa, como eventos, premios y compensaciones por mantenimiento.
-10. "Proveedor de tienda de aplicaciones": el operador de un mercado abierto, como Google Play o App Store, que permite instalar el Servicio y pagar en él.
+10. "Proveedor de tienda de aplicaciones": el operador de un mercado abierto, como Google Play, App Store u ONE store, que permite instalar el Servicio y pagar en él.
 11. "Publicación": la información, como textos, imágenes, vídeos y enlaces, que el Miembro publica en el Servicio.
 12. "Resolución del contrato de uso": la terminación del contrato de uso que el Miembro celebró con la Empresa, como la eliminación de la cuenta.
 
@@ -43,7 +43,7 @@ Estos Términos tienen por objeto establecer los derechos y obligaciones entre E
 
 ### Artículo 4 (Normas no previstas en los Términos)
 
-(1) La Empresa podrá establecer por separado políticas de funcionamiento o guías de uso para cada juego o Contenido de pago, que se aplicarán junto con estos Términos. En caso de conflicto entre estos Términos y las políticas de funcionamiento, prevalecerán estos Términos.
+(1) La Empresa podrá establecer por separado políticas de funcionamiento o guías de uso para cada juego o Contenido de pago, que se aplicarán junto con estos Términos. En caso de conflicto entre estos Términos y las políticas de funcionamiento, prevalecerán estos Términos. Política de funcionamiento de cada juego: [Tiny Heroes](operation-policy-es)
 
 (2) Las cuestiones no previstas en estos Términos se regirán por la legislación aplicable y los usos comerciales.
 
@@ -53,7 +53,7 @@ Estos Términos tienen por objeto establecer los derechos y obligaciones entre E
 
 (1) El contrato de uso se celebra cuando la persona que desea utilizar el Servicio acepta estos Términos y completa la instalación y ejecución del Servicio o la vinculación de la cuenta, y adquiere la condición de Miembro en el momento en que la Empresa lo acepta.
 
-(2) La aceptación de los Términos se realiza seleccionando el botón "Aceptar" al ejecutar el Servicio por primera vez.
+(2) La aceptación de los Términos se realiza seleccionando los elementos obligatorios en la pantalla de aceptación que aparece al ejecutar el Servicio por primera vez y pulsando el botón que completa la aceptación.
 
 (3) Las personas que no hayan alcanzado la edad establecida por la ley de su país de residencia (14 años en la República de Corea) solo pueden utilizar el Servicio con el consentimiento de su representante legal (padre, madre o tutor), y la Empresa podrá establecer un procedimiento para comprobarlo. Ejemplos de esa edad: 16 años — Alemania, Países Bajos, Irlanda, Polonia, Hungría, Rumanía, Croacia, Luxemburgo, Eslovaquia, Liechtenstein / 15 años — Francia, Chequia, Grecia, Eslovenia / 18 años — Indonesia, Malasia, India, Colombia / 20 años — Tailandia. En los demás países se aplica la edad establecida por la ley de ese país.
 
@@ -145,7 +145,7 @@ Estos Términos tienen por objeto establecer los derechos y obligaciones entre E
 
 (2) En caso de circunstancias inevitables, como catástrofes naturales, emergencias nacionales, cortes de electricidad, averías de las instalaciones del servicio, aumentos repentinos del uso o problemas de seguridad urgentes, la Empresa podrá suspender el Servicio sin aviso previo y, en tal caso, comunicará posteriormente el motivo y la duración.
 
-(3) Si, por causa imputable a la Empresa, el Servicio se suspende o falla sin aviso previo durante 4 horas o más en total en un día, la Empresa compensará únicamente el Contenido de pago con plazo, ampliando su plazo en el triple del tiempo de suspensión. Si un mantenimiento anunciado previamente supera en 10 horas o más el tiempo anunciado, ampliará el plazo en el tiempo excedido.
+(3) Si, por causa imputable a la Empresa, el Servicio se suspende o falla sin aviso previo durante 4 horas o más en total en un día, la Empresa compensará únicamente el Contenido de pago con plazo, ampliando su plazo en el triple del tiempo de suspensión. Si un mantenimiento anunciado previamente supera en 10 horas o más el tiempo anunciado, ampliará el plazo en el tiempo excedido. En el caso del Contenido cuyo plazo sea difícil de ampliar, la Empresa podrá compensar entregando moneda del juego o Contenido equivalente al valor del plazo que correspondería ampliar.
 
 ### Artículo 13 (Modificación y finalización del Servicio)
 
@@ -226,7 +226,10 @@ Mientras el Miembro utilice el Servicio, la Empresa conserva su historial de uso
 
 (7) En caso de pago excesivo o erróneo, la Empresa reembolsará el importe íntegro por el mismo medio de pago. No obstante, si el pago excesivo o erróneo se produjo por causa imputable al Miembro, este podrá tener que asumir los gastos del reembolso en una medida razonable.
 
-(8) Si se restringe el uso del Miembro o se resuelve su contrato de uso por infringir estos Términos, su derecho de uso del Contenido de pago que posea se extinguirá y la Empresa no reembolsará el importe de la compra.
+(8) Si se restringe el uso del Miembro o se resuelve su contrato de uso por infringir estos Términos, el Contenido de pago que posea se tratará de la siguiente manera.
+
+1. Suspensión por un plazo determinado: el Contenido de pago no se extinguirá y podrá volver a utilizarse cuando termine la suspensión. No obstante, el plazo de uso del Contenido de pago con plazo seguirá transcurriendo durante la suspensión y la Empresa no lo ampliará.
+2. Suspensión permanente o resolución del contrato de uso: el derecho de uso del Contenido de pago se extinguirá y la Empresa no reembolsará el importe de la compra. No obstante, si la legislación aplicable dispone otra cosa, se estará a lo que esta disponga.
 
 ### Artículo 18 bis (Recuperación y Diamantes por devolver por cancelación de pago o reembolso)
 
@@ -256,7 +259,7 @@ Mientras el Miembro utilice el Servicio, la Empresa conserva su historial de uso
 
 (10) El Contenido que se vincula a la cuenta en el momento de recibirlo y es difícil de revertir, como los personajes (Héroes, Mascotas, etc.), y el Contenido que cambia el estado de la cuenta, como la ampliación del inventario, podrán no recuperarse. En tal caso, la Empresa tratará la cantidad equivalente a su valor conforme a los apartados (5) a (8).
 
-(11) En el Contenido que otorga un derecho de uso, como la eliminación de anuncios, los pases y los productos de entrega periódica, dicho derecho se extinguirá. De las recompensas ya recibidas en virtud de dicho derecho, la moneda del juego se tratará conforme al apartado (1) y a los apartados (5) a (8), y las recompensas que no sean moneda del juego solo se recuperarán en la medida en que queden, sin convertirse en Diamantes por devolver. Los beneficios recibidos antes de la extinción del derecho no se calcularán por separado.
+(11) En el Contenido que otorga un derecho de uso, como la eliminación de anuncios, los pases y los productos de entrega periódica, dicho derecho se extinguirá. De las recompensas ya recibidas en virtud de dicho derecho, la moneda del juego se tratará conforme al apartado (1) y a los apartados (5) a (8), y las recompensas que no sean moneda del juego solo se recuperarán en la medida en que queden, sin convertirse en Diamantes por devolver. Los beneficios recibidos antes de la extinción del derecho no se calcularán por separado. No obstante, la moneda del juego ya recibida mediante un producto con plazo que entrega moneda del juego a diario podrá, pese a lo dispuesto en los apartados (5) y (6), no recuperarse y registrarse como Diamantes por devolver en la cantidad recibida. Dicha cantidad no superará el precio del producto, y las excepciones de los apartados (13) a (15) seguirán aplicándose.
 
 (12) Los criterios de tratamiento por tipo de producto se establecen en la política de funcionamiento.
 
@@ -397,7 +400,7 @@ Mientras el Miembro utilice el Servicio, la Empresa conserva su historial de uso
 
 ## Disposición adicional
 
-Estos Términos entran en vigor el 6 de noviembre de 2026.
+Estos Términos entran en vigor el 12 de enero de 2027. Los Términos anteriores pueden consultarse [aquí](terms-of-service-es-20261106).
 
 #### Datos de la empresa
 

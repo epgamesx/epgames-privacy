@@ -23,7 +23,7 @@ Estes Termos têm por objeto estabelecer os direitos e deveres entre a EP Games 
 7. "Conteúdo pago": o Conteúdo que o Membro compra mediante pagamento por meio de um Provedor de loja de aplicativos.
 8. "Moeda do jogo": a moeda virtual utilizada no Serviço para comprar Conteúdo pago ou avançar no jogo.
 9. "Recompensas de eventos": a moeda do jogo, os itens etc. concedidos gratuitamente conforme a política da Empresa, como eventos, prêmios e compensações por manutenção.
-10. "Provedor de loja de aplicativos": o operador de mercado aberto, como Google Play ou App Store, que permite instalar o Serviço e efetuar pagamentos nele.
+10. "Provedor de loja de aplicativos": o operador de mercado aberto, como Google Play, App Store ou ONE store, que permite instalar o Serviço e efetuar pagamentos nele.
 11. "Publicação": as informações, como textos, imagens, vídeos e links, que o Membro publica no Serviço.
 12. "Rescisão do contrato de uso": o término do contrato de uso que o Membro celebrou com a Empresa, como a exclusão da conta.
 
@@ -43,7 +43,7 @@ Estes Termos têm por objeto estabelecer os direitos e deveres entre a EP Games 
 
 ### Artigo 4 (Normas não previstas nos Termos)
 
-(1) A Empresa poderá estabelecer separadamente políticas de operação ou guias de uso para cada jogo ou Conteúdo pago, que se aplicarão juntamente com estes Termos. Em caso de conflito entre estes Termos e as políticas de operação, prevalecerão estes Termos.
+(1) A Empresa poderá estabelecer separadamente políticas de operação ou guias de uso para cada jogo ou Conteúdo pago, que se aplicarão juntamente com estes Termos. Em caso de conflito entre estes Termos e as políticas de operação, prevalecerão estes Termos. Política de operação de cada jogo: [Tiny Heroes](operation-policy-pt)
 
 (2) As questões não previstas nestes Termos serão regidas pela legislação aplicável e pelos usos comerciais.
 
@@ -53,7 +53,7 @@ Estes Termos têm por objeto estabelecer os direitos e deveres entre a EP Games 
 
 (1) O contrato de uso é celebrado quando a pessoa que deseja utilizar o Serviço aceita estes Termos e conclui a instalação e execução do Serviço ou a vinculação da conta, e ela adquire a condição de Membro no momento em que a Empresa a aceita.
 
-(2) A aceitação dos Termos é feita selecionando o botão "Aceitar" ao executar o Serviço pela primeira vez.
+(2) A aceitação dos Termos é feita selecionando os itens obrigatórios na tela de aceitação exibida ao executar o Serviço pela primeira vez e pressionando o botão que conclui a aceitação.
 
 (3) As pessoas que não tenham atingido a idade estabelecida pela lei do seu país de residência (14 anos na República da Coreia) somente podem utilizar o Serviço com o consentimento de seu representante legal (pai, mãe ou responsável), e a Empresa poderá estabelecer um procedimento para verificar isso. Exemplos dessa idade: 16 anos — Alemanha, Países Baixos, Irlanda, Polônia, Hungria, Romênia, Croácia, Luxemburgo, Eslováquia, Liechtenstein / 15 anos — França, Tchéquia, Grécia, Eslovênia / 18 anos — Indonésia, Malásia, Índia, Colômbia / 20 anos — Tailândia. Nos demais países, aplica-se a idade estabelecida pela lei do respectivo país.
 
@@ -145,7 +145,7 @@ Estes Termos têm por objeto estabelecer os direitos e deveres entre a EP Games 
 
 (2) Em caso de circunstâncias inevitáveis, como desastres naturais, emergências nacionais, quedas de energia, falhas nas instalações do serviço, aumento repentino de uso ou problemas urgentes de segurança, a Empresa poderá suspender o Serviço sem aviso prévio e, nesse caso, informará posteriormente o motivo e a duração.
 
-(3) Se, por culpa da Empresa, o Serviço for suspenso ou apresentar falhas sem aviso prévio por 4 horas ou mais no total em um dia, a Empresa compensará somente o Conteúdo pago com prazo, prorrogando seu prazo pelo triplo do tempo de suspensão. Se uma manutenção anunciada previamente exceder em 10 horas ou mais o tempo anunciado, prorrogará o prazo pelo tempo excedido.
+(3) Se, por culpa da Empresa, o Serviço for suspenso ou apresentar falhas sem aviso prévio por 4 horas ou mais no total em um dia, a Empresa compensará somente o Conteúdo pago com prazo, prorrogando seu prazo pelo triplo do tempo de suspensão. Se uma manutenção anunciada previamente exceder em 10 horas ou mais o tempo anunciado, prorrogará o prazo pelo tempo excedido. No caso de Conteúdo cujo prazo seja difícil de prorrogar, a Empresa poderá compensar concedendo moeda do jogo ou Conteúdo equivalente ao valor do prazo a ser prorrogado.
 
 ### Artigo 13 (Alteração e encerramento do Serviço)
 
@@ -226,7 +226,10 @@ Enquanto o Membro utilizar o Serviço, a Empresa armazena seu histórico de uso 
 
 (7) Em caso de pagamento em excesso ou indevido, a Empresa reembolsará o valor integral pelo mesmo meio de pagamento. No entanto, se o pagamento em excesso ou indevido ocorrer por culpa do Membro, este poderá ter de arcar com os custos do reembolso em medida razoável.
 
-(8) Se o uso do Membro for restringido ou seu contrato de uso for rescindido por violação destes Termos, seu direito de uso do Conteúdo pago que possuir será extinto e a Empresa não reembolsará o valor da compra.
+(8) Se o uso do Membro for restringido ou seu contrato de uso for rescindido por violação destes Termos, o Conteúdo pago que possuir será tratado da seguinte forma.
+
+1. Suspensão por prazo determinado: o Conteúdo pago não será extinto e poderá ser usado novamente quando a suspensão terminar. No entanto, o prazo de uso do Conteúdo pago com prazo continuará correndo durante a suspensão, e a Empresa não o prorrogará.
+2. Suspensão permanente ou rescisão do contrato de uso: o direito de uso do Conteúdo pago será extinto e a Empresa não reembolsará o valor da compra. No entanto, se a legislação aplicável dispuser de outra forma, prevalecerá o que ela determinar.
 
 ### Artigo 18-A (Recuperação e Diamante a Devolver por cancelamento de pagamento ou reembolso)
 
@@ -256,7 +259,7 @@ Enquanto o Membro utilizar o Serviço, a Empresa armazena seu histórico de uso 
 
 (10) O Conteúdo que se vincula à conta no momento do recebimento e é difícil de reverter, como os personagens (Heróis, Pets etc.), e o Conteúdo que altera o estado da conta, como a ampliação do inventário, poderão não ser recuperados. Nesse caso, a Empresa tratará a quantidade equivalente a seu valor conforme os parágrafos (5) a (8).
 
-(11) No Conteúdo que concede um direito de uso, como a remoção de anúncios, passes e produtos de concessão periódica, esse direito será extinto. Das recompensas já recebidas em virtude desse direito, a moeda do jogo será tratada conforme o parágrafo (1) e os parágrafos (5) a (8), e as recompensas que não forem moeda do jogo serão recuperadas somente na medida em que restarem, sem conversão em Diamante a Devolver. Os benefícios recebidos antes da extinção do direito não serão calculados separadamente.
+(11) No Conteúdo que concede um direito de uso, como a remoção de anúncios, passes e produtos de concessão periódica, esse direito será extinto. Das recompensas já recebidas em virtude desse direito, a moeda do jogo será tratada conforme o parágrafo (1) e os parágrafos (5) a (8), e as recompensas que não forem moeda do jogo serão recuperadas somente na medida em que restarem, sem conversão em Diamante a Devolver. Os benefícios recebidos antes da extinção do direito não serão calculados separadamente. No entanto, a moeda do jogo já recebida por meio de um produto com prazo que concede moeda do jogo diariamente poderá, não obstante os parágrafos (5) e (6), não ser recuperada e ser registrada como Diamante a Devolver na quantidade recebida. Essa quantidade não excederá o preço do produto, e as exceções dos parágrafos (13) a (15) continuarão a ser aplicadas.
 
 (12) Os critérios de tratamento por tipo de produto são estabelecidos na política de operação.
 
@@ -397,7 +400,7 @@ Enquanto o Membro utilizar o Serviço, a Empresa armazena seu histórico de uso 
 
 ## Disposição complementar
 
-Estes Termos entram em vigor em 6 de novembro de 2026.
+Estes Termos entram em vigor em 12 de janeiro de 2027. Os Termos anteriores podem ser consultados [aqui](terms-of-service-pt-20261106).
 
 #### Dados da empresa
 

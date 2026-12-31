@@ -23,7 +23,7 @@ Ketentuan ini bertujuan untuk mengatur hak dan kewajiban antara EP Games (이피
 7. "Konten Berbayar" adalah Konten yang dibeli Anggota dengan membayar melalui operator toko aplikasi.
 8. "Mata Uang Game" adalah mata uang virtual yang dapat digunakan di dalam Layanan untuk membeli Konten Berbayar atau memainkan game.
 9. "Mata Uang Acara" adalah Mata Uang Game dan item yang diberikan secara cuma-cuma kepada Anggota sesuai kebijakan Perusahaan, seperti acara, hadiah, dan kompensasi pemeliharaan.
-10. "Operator Toko Aplikasi" adalah operator pasar terbuka seperti Google Play dan App Store yang memungkinkan Layanan dipasang dan dibayar.
+10. "Operator Toko Aplikasi" adalah operator pasar terbuka seperti Google Play, App Store, dan ONE store yang memungkinkan Layanan dipasang dan dibayar.
 11. "Kiriman" adalah informasi seperti teks, gambar, video, dan tautan yang dikirimkan Anggota di dalam Layanan.
 12. "Pengakhiran Perjanjian Penggunaan" adalah berakhirnya perjanjian penggunaan layanan antara Anggota dan Perusahaan, seperti melalui penghapusan akun.
 
@@ -43,7 +43,7 @@ Ketentuan ini bertujuan untuk mengatur hak dan kewajiban antara EP Games (이피
 
 ### Pasal 4 (Aturan di Luar Ketentuan)
 
-(1) Perusahaan dapat menetapkan kebijakan operasional atau panduan penggunaan tersendiri untuk game atau Konten Berbayar tertentu, yang berlaku bersama dengan Ketentuan ini. Jika Ketentuan ini bertentangan dengan kebijakan operasional, Ketentuan ini yang berlaku.
+(1) Perusahaan dapat menetapkan kebijakan operasional atau panduan penggunaan tersendiri untuk game atau Konten Berbayar tertentu, yang berlaku bersama dengan Ketentuan ini. Jika Ketentuan ini bertentangan dengan kebijakan operasional, Ketentuan ini yang berlaku. Kebijakan operasional tiap game: [Jagoan Cilik](operation-policy-id)
 
 (2) Hal-hal yang tidak diatur dalam Ketentuan ini mengikuti peraturan perundang-undangan terkait dan kebiasaan dagang.
 
@@ -53,7 +53,7 @@ Ketentuan ini bertujuan untuk mengatur hak dan kewajiban antara EP Games (이피
 
 (1) Perjanjian Penggunaan terbentuk ketika orang yang ingin menggunakan Layanan menyetujui Ketentuan ini dan memasang · menjalankan Layanan atau menyelesaikan penautan akun, dan orang tersebut memperoleh status Anggota sejak Perusahaan menerimanya.
 
-(2) Persetujuan atas Ketentuan diberikan dengan memilih tombol "Setuju" saat Layanan pertama kali dijalankan.
+(2) Persetujuan atas Ketentuan diberikan dengan memilih butir yang wajib pada layar persetujuan yang muncul saat Layanan pertama kali dijalankan, lalu menekan tombol untuk menyelesaikan persetujuan.
 
 (3) Orang yang belum mencapai usia yang ditetapkan oleh hukum negara tempat tinggalnya (14 tahun di Republik Korea) hanya dapat menggunakan Layanan jika telah memperoleh persetujuan wali sah (orang tua atau wali), dan Perusahaan dapat menyediakan prosedur untuk memastikannya. Contoh usia tersebut: 16 tahun — Jerman, Belanda, Irlandia, Polandia, Hongaria, Rumania, Kroasia, Luksemburg, Slovakia, Liechtenstein / 15 tahun — Prancis, Ceko, Yunani, Slovenia / 18 tahun — Indonesia, Malaysia, India, Kolombia / 20 tahun — Thailand. Untuk negara lain, berlaku usia yang ditetapkan oleh hukum negara tersebut.
 
@@ -145,7 +145,7 @@ Ketentuan ini bertujuan untuk mengatur hak dan kewajiban antara EP Games (이피
 
 (2) Jika terdapat alasan yang tidak dapat dihindari seperti bencana alam, keadaan darurat nasional, pemadaman listrik, gangguan fasilitas layanan, lonjakan penggunaan, atau masalah keamanan mendesak, Perusahaan dapat menghentikan Layanan tanpa pengumuman sebelumnya, dan dalam hal ini akan mengumumkan alasan dan jangka waktunya setelahnya.
 
-(3) Jika karena kesalahan Perusahaan Layanan terhenti atau terganggu tanpa pengumuman sebelumnya selama total 4 jam atau lebih dalam 1 hari, Perusahaan akan memberikan kompensasi khusus untuk Konten Berbayar berjangka dengan memperpanjang masa berlakunya selama 3 kali waktu penghentian. Jika pemeliharaan yang telah diumumkan sebelumnya melebihi waktu yang diumumkan selama 10 jam atau lebih, masa berlaku diperpanjang sebanyak waktu kelebihannya.
+(3) Jika karena kesalahan Perusahaan Layanan terhenti atau terganggu tanpa pengumuman sebelumnya selama total 4 jam atau lebih dalam 1 hari, Perusahaan akan memberikan kompensasi khusus untuk Konten Berbayar berjangka dengan memperpanjang masa berlakunya selama 3 kali waktu penghentian. Jika pemeliharaan yang telah diumumkan sebelumnya melebihi waktu yang diumumkan selama 10 jam atau lebih, masa berlaku diperpanjang sebanyak waktu kelebihannya. Untuk Konten yang masa berlakunya sulit diperpanjang, Perusahaan dapat memberikan kompensasi dengan cara memberikan Mata Uang Game atau Konten yang setara dengan nilai masa perpanjangan tersebut.
 
 ### Pasal 13 (Perubahan dan Penghentian Layanan)
 
@@ -226,7 +226,10 @@ Selama Anggota menggunakan Layanan, Perusahaan menyimpan catatan penggunaan game
 
 (7) Jika terjadi kelebihan atau kesalahan pembayaran, Perusahaan akan mengembalikan seluruh jumlahnya dengan cara yang sama dengan pembayaran. Namun, jika kelebihan atau kesalahan pembayaran terjadi karena kesalahan Anggota, biaya yang diperlukan untuk pengembalian dapat ditanggung oleh Anggota dalam batas yang wajar.
 
-(8) Jika Anggota dikenai sanksi pembatasan penggunaan atau pengakhiran Perjanjian Penggunaan karena melanggar Ketentuan ini, hak penggunaan Konten Berbayar yang dimiliki Anggota hapus dan Perusahaan tidak mengembalikan uang pembelian.
+(8) Jika Anggota dikenai sanksi pembatasan penggunaan atau pengakhiran Perjanjian Penggunaan karena melanggar Ketentuan ini, Konten Berbayar yang dimiliki Anggota diperlakukan sebagai berikut.
+
+1. Penangguhan untuk jangka waktu tertentu: Konten Berbayar tidak hapus dan dapat digunakan kembali setelah penangguhan berakhir. Namun, masa penggunaan Konten Berbayar berjangka tetap berjalan selama penangguhan, dan Perusahaan tidak memperpanjang masa tersebut.
+2. Penangguhan permanen atau pengakhiran Perjanjian Penggunaan: hak penggunaan Konten Berbayar hapus dan Perusahaan tidak mengembalikan uang pembelian. Namun, jika peraturan perundang-undangan terkait menentukan lain, ketentuan tersebut yang berlaku.
 
 ### Pasal 18-2 (Penarikan Kembali dan Berlian Kembali akibat Pembatalan Pembayaran · Pengembalian Dana)
 
@@ -256,7 +259,7 @@ Selama Anggota menggunakan Layanan, Perusahaan menyimpan catatan penggunaan game
 
 (10) Konten seperti karakter (Pahlawan · Peliharaan, dan sebagainya) yang langsung melekat pada akun saat diberikan dan sulit dikembalikan, serta Konten yang mengubah status akun seperti perluasan ruang penyimpanan, dapat tidak ditarik kembali; dalam hal ini Perusahaan memproses jumlah yang setara dengan nilainya sesuai ayat (5) sampai dengan ayat (8).
 
-(11) Untuk Konten yang memberikan hak penggunaan seperti penghapusan iklan · pass · produk pemberian berjangka, hak tersebut diakhiri. Dari hadiah yang telah diterima melalui hak tersebut, Mata Uang Game diproses sesuai ayat (1) dan ayat (5) sampai dengan ayat (8), sedangkan hadiah selain Mata Uang Game hanya ditarik kembali sebanyak yang tersisa dan tidak dihitung sebagai Berlian Kembali. Manfaat yang dinikmati sebelum hak berakhir tidak dihitung secara terpisah.
+(11) Untuk Konten yang memberikan hak penggunaan seperti penghapusan iklan · pass · produk pemberian berjangka, hak tersebut diakhiri. Dari hadiah yang telah diterima melalui hak tersebut, Mata Uang Game diproses sesuai ayat (1) dan ayat (5) sampai dengan ayat (8), sedangkan hadiah selain Mata Uang Game hanya ditarik kembali sebanyak yang tersisa dan tidak dihitung sebagai Berlian Kembali. Manfaat yang dinikmati sebelum hak berakhir tidak dihitung secara terpisah. Namun, Mata Uang Game yang telah diterima dari produk berjangka yang memberikan Mata Uang Game setiap hari dapat, menyimpang dari ayat (5) dan ayat (6), tidak ditarik kembali, melainkan dicatat sebagai Berlian Kembali sebanyak yang telah diterima. Jumlah tersebut tidak melebihi harga produk itu, dan pengecualian dalam ayat (13) sampai dengan ayat (15) tetap berlaku.
 
 (12) Dasar penanganan per jenis produk ditetapkan dalam kebijakan operasional.
 
@@ -397,7 +400,7 @@ Selama Anggota menggunakan Layanan, Perusahaan menyimpan catatan penggunaan game
 
 ## Ketentuan Tambahan
 
-Ketentuan ini berlaku mulai tanggal 6 November 2026.
+Ketentuan ini berlaku mulai tanggal 12 Januari 2027. Ketentuan sebelumnya dapat dilihat [di sini](terms-of-service-id-20261106).
 
 #### Informasi Usaha
 

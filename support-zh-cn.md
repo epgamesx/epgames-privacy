@@ -16,7 +16,7 @@
 
 - 游戏名称
 - 设备型号和操作系统版本（例：iPhone 15 · iOS 18、Galaxy S24 · Android 14）
-- 下载游戏的商店（App Store · Google Play 等）
+- 下载游戏的商店（App Store · Google Play · ONE store 等）
 - 问题描述：在做什么时出现了什么问题，如有截图请一并附上
 
 ## 조선맞고록 (Joseon Matgo) 常见问题

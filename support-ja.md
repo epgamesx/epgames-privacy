@@ -16,7 +16,7 @@ EP Games のゲームをご利用いただきありがとうございます。�
 
 - ゲーム名
 - 端末名と OS のバージョン(例: iPhone 15 · iOS 18、Galaxy S24 · Android 14)
-- ダウンロードしたストア(App Store · Google Play など)
+- ダウンロードしたストア(App Store · Google Play · ONE store など)
 - 症状: 何をしているときにどのような問題が起きたか(スクリーンショットがあれば添付してください)
 
 ## 조선맞고록 (Joseon Matgo) よくある質問

@@ -16,7 +16,7 @@ Chúng tôi đọc mọi thư theo thứ tự nhận được và trả lời qu
 
 - Tên game
 - Tên thiết bị và phiên bản hệ điều hành (ví dụ: iPhone 15 · iOS 18, Galaxy S24 · Android 14)
-- Cửa hàng bạn đã tải game (App Store · Google Play, v.v.)
+- Cửa hàng bạn đã tải game (App Store · Google Play · ONE store, v.v.)
 - Hiện tượng: bạn đang làm gì thì gặp vấn đề gì, kèm ảnh chụp màn hình nếu có
 
 ## Câu hỏi thường gặp về 조선맞고록 (Joseon Matgo)

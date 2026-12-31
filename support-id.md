@@ -16,7 +16,7 @@ Agar kami dapat memeriksa masalah Anda dengan cepat, mohon sertakan informasi be
 
 - Nama game
 - Model perangkat dan versi sistem operasi (contoh: iPhone 15 · iOS 18, Galaxy S24 · Android 14)
-- Toko tempat Anda mengunduh game (App Store, Google Play, dll.)
+- Toko tempat Anda mengunduh game (App Store, Google Play, ONE store, dll.)
 - Gejala: apa yang sedang Anda lakukan dan masalah apa yang terjadi, sertakan tangkapan layar jika ada
 
 ## Pertanyaan Umum 조선맞고록 (Joseon Matgo)

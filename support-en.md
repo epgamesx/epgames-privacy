@@ -16,7 +16,7 @@ To help us look into your issue quickly, please tell us:
 
 - The game's name
 - Your device model and OS version (e.g. iPhone 15 · iOS 18, Galaxy S24 · Android 14)
-- The store you downloaded the game from (App Store, Google Play, etc.)
+- The store you downloaded the game from (App Store, Google Play, ONE store, etc.)
 - What happened: what you were doing and what went wrong, with a screenshot if you have one
 
 <a id="data-deletion"></a>
