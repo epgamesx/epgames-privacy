@@ -75,7 +75,7 @@ Chính sách vận hành này quy định cách EP Games (이피게임즈, sau �
 - Tướng và linh thú được trao trực tiếp · sức chứa tay nải: giữ nguyên → giá trị tương ứng trở thành Kim cương phải trả.
 - Xóa quảng cáo: quyền lợi chấm dứt (quảng cáo hiển thị trở lại, tính năng tự thức tỉnh được trao kèm cũng bị tắt) · không có Kim cương phải trả.
 - Pass: hàng phần thưởng trả phí bị khóa lại. Trong số phần thưởng trả phí đã nhận, kim cương bị thu hồi và phần thiếu trở thành Kim cương phải trả. Phần thưởng không phải kim cương chỉ bị thu hồi trong phạm vi còn lại, dù thiếu cũng không phát sinh Kim cương phải trả. Phần thưởng khó hoàn tác được giữ nguyên.
-- Thẻ tháng kim cương: ngừng trao cho những ngày còn lại. Kim cương nhận ngay khi mua được xử lý như mục "Kim cương" ở trên, còn kim cương nhận hằng ngày trở thành Kim cương phải trả đúng bằng số đã nhận.
+- Thẻ tháng kim cương: ngừng trao cho những ngày còn lại. Kim cương nhận ngay khi mua được xử lý như mục "Kim cương" ở trên, còn kim cương nhận hằng ngày trở thành Kim cương phải trả đúng bằng số đã nhận. Vé vào nhận hằng ngày chỉ bị thu hồi theo số lượng còn lại.
 
 ### 3. Kim cương phải trả
 

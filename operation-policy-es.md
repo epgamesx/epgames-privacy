@@ -75,7 +75,7 @@ Esta política de funcionamiento establece, conforme al artículo 4 de los [Tér
 - Héroes y mascotas entregados directamente · capacidad de la bolsa: se conservan → su valor pasa a Diamantes por devolver.
 - Sin anuncios: el derecho termina (los anuncios vuelven a mostrarse y el autodespertar incluido se desactiva) · sin Diamantes por devolver.
 - Pases: la fila de pago vuelve a bloquearse. De las recompensas de pago ya recibidas, los diamantes se recuperan y lo que falte pasa a Diamantes por devolver. Las recompensas que no son diamantes solo se recuperan en la medida en que queden, sin generar Diamantes por devolver por lo que falte. Las recompensas difíciles de revertir se conservan.
-- Pase mensual de diamantes: se detiene la entrega de los días restantes. Los diamantes recibidos al momento de la compra se tratan como los "Diamantes" anteriores, y los recibidos cada día pasan a Diamantes por devolver en la cantidad recibida.
+- Pase mensual de diamantes: se detiene la entrega de los días restantes. Los diamantes recibidos al momento de la compra se tratan como los "Diamantes" anteriores, y los recibidos cada día pasan a Diamantes por devolver en la cantidad recibida. Las entradas recibidas cada día solo se recuperan en la medida en que queden.
 
 ### 3. Diamantes por devolver
 
