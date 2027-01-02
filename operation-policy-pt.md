@@ -75,7 +75,7 @@ Esta política de operação define, conforme o artigo 4 dos [Termos de Uso](ter
 - Heróis e pets concedidos diretamente · espaço da bolsa: são mantidos → o valor deles vira Diamante a Devolver.
 - Sem Anúncios: o direito termina (os anúncios voltam a aparecer e o despertar automático concedido junto é desativado) · sem Diamante a Devolver.
 - Passes: a faixa paga volta a ser bloqueada. Das recompensas pagas já recebidas, os diamantes são recuperados e o que faltar vira Diamante a Devolver. As recompensas que não são diamantes são recuperadas apenas na medida em que ainda restarem, sem gerar Diamante a Devolver pelo que faltar. As recompensas difíceis de reverter são mantidas.
-- Passe Mensal de Diamante: a entrega dos dias restantes é interrompida. Os diamantes recebidos na hora da compra são tratados como os "Diamantes" acima, e os recebidos a cada dia viram Diamante a Devolver na quantidade recebida. Os ingressos recebidos a cada dia são recuperados apenas na quantidade restante.
+- Passe Mensal de Diamante · Passe Mensal de Evolução Premium: a entrega dos dias restantes é interrompida. Os diamantes recebidos na hora da compra são tratados como os "Diamantes" acima, e os recebidos a cada dia viram Diamante a Devolver na quantidade recebida. Os ingressos recebidos a cada dia são recuperados apenas na quantidade restante.
 
 ### 3. Diamante a Devolver
 

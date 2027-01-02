@@ -75,7 +75,7 @@ This Operation Policy sets out how EP Games (the "Company") operates Tiny Heroes
 - Directly granted heroes and pets · bag slots: kept → their value becomes Diamonds to Return.
 - Remove Ads: the right ends (ads return, and the auto Awakening that came with it turns off) · no Diamonds to Return.
 - Passes: the paid track is locked again. Of the paid rewards already received, Diamonds are taken back and anything missing becomes Diamonds to Return. Rewards other than Diamonds are taken back only to the extent they remain, with no Diamonds to Return. Rewards that are hard to undo are left as they are.
-- Diamond Monthly Pass: the remaining days stop. Diamonds received at purchase are handled like "Diamonds" above, and Diamonds received daily become Diamonds to Return in the amount received. Dungeon Passes received daily are taken back only to the extent they remain.
+- Diamond Monthly Pass · Premium Growth Monthly Pass: the remaining days stop. Diamonds received at purchase are handled like "Diamonds" above, and Diamonds received daily become Diamonds to Return in the amount received. Dungeon Passes received daily are taken back only to the extent they remain.
 
 ### 3. Diamonds to Return
 

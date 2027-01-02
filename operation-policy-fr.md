@@ -75,7 +75,7 @@ Les présentes règles de fonctionnement précisent, en application de l'article
 - Héros et familiers attribués directement · capacité du sac : conservés → leur valeur devient des Diamants à rendre.
 - Sans pub : le droit prend fin (les publicités réapparaissent et l'éveil auto accordé en même temps est désactivé) · aucun Diamant à rendre.
 - Passes : la partie payante est de nouveau verrouillée. Parmi les récompenses payantes déjà reçues, les diamants sont récupérés et ce qui manque devient des Diamants à rendre. Les récompenses autres que les diamants ne sont récupérées que dans la limite de ce qu'il en reste, sans Diamants à rendre pour ce qui manque. Les récompenses difficiles à annuler sont conservées.
-- Passe mensuel de diamants : l'attribution pour les jours restants s'arrête. Les diamants reçus immédiatement à l'achat sont traités comme les « Diamants » ci-dessus, et les diamants reçus chaque jour deviennent des Diamants à rendre à hauteur de la quantité reçue. Les tickets d'entrée reçus chaque jour ne sont récupérés que dans la limite de ce qu'il en reste.
+- Passe mensuel de diamants · Passe mensuel de progression premium : l'attribution pour les jours restants s'arrête. Les diamants reçus immédiatement à l'achat sont traités comme les « Diamants » ci-dessus, et les diamants reçus chaque jour deviennent des Diamants à rendre à hauteur de la quantité reçue. Les tickets d'entrée reçus chaque jour ne sont récupérés que dans la limite de ce qu'il en reste.
 
 ### 3. Diamants à rendre
 

@@ -75,7 +75,7 @@ Diese Betriebsrichtlinien legen gemäß Artikel 4 der [Nutzungsbedingungen](term
 - Direkt gewährte Helden und Begleiter · Beutelplätze: bleiben erhalten → ihr Wert wird zu Rückgabe-Diamanten.
 - Werbefrei: Das Recht endet (Werbung erscheint wieder, und das zugleich gewährte Auto-Erwachen wird ausgeschaltet) · keine Rückgabe-Diamanten.
 - Pässe: Die kostenpflichtige Belohnungsreihe wird wieder gesperrt. Von den bereits erhaltenen kostenpflichtigen Belohnungen werden Diamanten zurückgenommen; der fehlende Teil wird zu Rückgabe-Diamanten. Andere Belohnungen als Diamanten werden nur zurückgenommen, soweit sie noch vorhanden sind; auch wenn etwas fehlt, entstehen keine Rückgabe-Diamanten. Belohnungen, die sich nur schwer rückgängig machen lassen, bleiben erhalten.
-- Diamanten-Monatsabo: Die Ausgabe für die verbleibenden Tage endet. Beim Kauf sofort erhaltene Diamanten werden wie oben unter „Diamanten“ behandelt; täglich erhaltene Diamanten werden in der erhaltenen Höhe zu Rückgabe-Diamanten. Täglich erhaltene Eintrittskarten werden nur zurückgenommen, soweit sie noch vorhanden sind.
+- Diamanten-Monatsabo · Premium-Wachstums-Monatsabo: Die Ausgabe für die verbleibenden Tage endet. Beim Kauf sofort erhaltene Diamanten werden wie oben unter „Diamanten“ behandelt; täglich erhaltene Diamanten werden in der erhaltenen Höhe zu Rückgabe-Diamanten. Täglich erhaltene Eintrittskarten werden nur zurückgenommen, soweit sie noch vorhanden sind.
 
 ### 3. Rückgabe-Diamanten
 
