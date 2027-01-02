@@ -318,4 +318,4 @@
 | 게임 | 적용하는 내용 |
 | --- | --- |
 | 조선맞고록 | [기존 방침](privacy-policy-ko-20261106)의 해당 조항을 따른다 |
-| Tiny Heroes: Idle RPG | [기존 방침](privacy-policy-ko-20261106)의 해당 조항을 따른다. 다만 기기 알림을 허용한 경우 푸시 알림용 기기 토큰을 추가로 처리하며, 푸시 알림의 전달은 Google LLC(Firebase Cloud Messaging · 미국 및 Google이 데이터 센터를 운영하는 나라로 이전)에 위탁한다 |
+| Tiny Heroes: Idle RPG | [기존 방침](privacy-policy-ko-20261106)의 해당 조항을 따른다. 다만 기기 알림을 허용한 경우 푸시 알림용 기기 토큰을 추가로 처리하며, 푸시 알림의 전달은 Google LLC(Firebase Cloud Messaging · 미국 및 Google이 데이터 센터를 운영하는 나라로 이전)에 위탁한다. 게임을 시작할 때 보여 주는 그림 공지의 전달은 Cloudflare, Inc.(Cloudflare Pages · 연락처 https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com)에 위탁하며, 그림을 불러올 때 IP 주소와 접속 정보가 암호화된 통신망으로 미국, 유럽경제지역 등 Cloudflare가 사업을 하는 나라로 이전되고, Cloudflare 방침이 정한 기간 동안 보관된다 |

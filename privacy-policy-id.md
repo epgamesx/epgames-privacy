@@ -75,6 +75,7 @@ Jika Perusahaan bermaksud menggunakan data pribadi di luar tujuan di atas atau m
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Penayangan iklan berhadiah di dalam Layanan (saat tidak ada iklan Google AdMob dan pada versi ONE store), pengukuran kinerja iklan | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
 | ONE store Co., Ltd. (versi ONE store · Republik Korea) | Penautan login ONE store, pemrosesan pembayaran dalam aplikasi | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
 | Apple Inc. (jika versi iOS disediakan) | Penautan login Apple, pemrosesan pembayaran dalam aplikasi | Hingga penghapusan akun atau berakhirnya kontrak penyerahan |
+| Cloudflare, Inc. (Cloudflare Pages) | Penyampaian gambar pengumuman saat game dimulai | Selama jangka waktu yang ditetapkan dalam kebijakan Cloudflare |
 
 (3) Perusahaan dapat membagikan statistik penggunaan dan ulasan aplikasi yang telah dianonimkan sehingga tidak dapat mengidentifikasi individu kepada pihak ketiga untuk tujuan penyusunan statistik, peningkatan layanan, serta iklan dan pemasaran.
 
@@ -87,6 +88,7 @@ Jika Perusahaan bermaksud menggunakan data pribadi di luar tujuan di atas atau m
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Amerika Serikat (dan negara tempat Google mengoperasikan pusat data) | Informasi perangkat, pengenal iklan, catatan penggunaan · kesalahan, catatan pembayaran, pengenal akun, token perangkat untuk notifikasi push (jika notifikasi perangkat diizinkan) | Sewaktu-waktu selama Layanan digunakan, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | Amerika Serikat dan negara lain tempat Unity memproses data | Informasi perangkat, pengenal iklan, alamat IP, informasi respons iklan | Saat iklan dimuat dan ditampilkan, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
 | Apple Inc. (versi iOS)<br>(https://www.apple.com/legal/privacy/contact/) | Amerika Serikat | Pengenal akun, catatan pembayaran | Saat login · pembayaran, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
+| Cloudflare, Inc. (Cloudflare Pages)<br>(https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com) | Amerika Serikat, Wilayah Ekonomi Eropa, dan negara lain tempat Cloudflare beroperasi | Alamat IP, informasi koneksi | Saat gambar pengumuman dimuat ketika game dimulai, dikirim melalui jaringan terenkripsi | Sesuai tabel ayat (2) | Sesuai tabel ayat (2) |
 
 ## Pasal 7 (Jangka Waktu Penyimpanan dan Penggunaan Data Pribadi)
 

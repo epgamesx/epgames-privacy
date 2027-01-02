@@ -75,6 +75,7 @@ Se a Empresa pretender utilizar os dados pessoais para finalidades diferentes da
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Exibição de anúncios premiados no Serviço (quando não houver anúncio do Google AdMob e na versão ONE store), medição do desempenho dos anúncios | Até a exclusão da conta ou o término do contrato de terceirização |
 | ONE store Co., Ltd. (versão ONE store · República da Coreia) | Vinculação de login com a ONE store, processamento de pagamentos no aplicativo | Até a exclusão da conta ou o término do contrato de terceirização |
 | Apple Inc. (quando a versão iOS for oferecida) | Vinculação de login com a Apple, processamento de pagamentos no aplicativo | Até a exclusão da conta ou o término do contrato de terceirização |
+| Cloudflare, Inc. (Cloudflare Pages) | Entrega das imagens de avisos ao iniciar o jogo | Pelo prazo definido na política da Cloudflare |
 
 (3) A Empresa pode compartilhar com terceiros estatísticas de uso e avaliações do aplicativo anonimizadas, que não permitem identificar pessoas, para fins estatísticos, de melhoria do Serviço, de publicidade e de marketing.
 
@@ -87,6 +88,7 @@ Se a Empresa pretender utilizar os dados pessoais para finalidades diferentes da
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Estados Unidos (e outros países onde o Google opera data centers) | Informações do aparelho, identificador de publicidade, registros de uso e erros, histórico de pagamentos, identificador da conta, token do aparelho para notificações push (se você permitiu as notificações do aparelho) | Continuamente durante o uso do Serviço, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | Estados Unidos e outros países onde a Unity trata dados | Informações do aparelho, identificador de publicidade, endereço IP, informações de interação com anúncios | Ao carregar e exibir anúncios, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
 | Apple Inc. (versão iOS)<br>(https://www.apple.com/legal/privacy/contact/) | Estados Unidos | Identificador da conta, histórico de pagamentos | No login e no pagamento, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
+| Cloudflare, Inc. (Cloudflare Pages)<br>(https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com) | Estados Unidos, Espaço Econômico Europeu e outros países onde a Cloudflare opera | Endereço IP, informações de conexão | Ao carregar as imagens de avisos ao iniciar o jogo, por redes criptografadas | Conforme a tabela do parágrafo (2) | Conforme a tabela do parágrafo (2) |
 
 ## Artigo 7 (Prazo de retenção e uso dos dados pessoais)
 

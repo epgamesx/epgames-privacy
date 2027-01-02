@@ -75,6 +75,7 @@ Möchte das Unternehmen personenbezogene Daten für andere als die oben genannte
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Anzeige von Prämienwerbung im Dienst (wenn keine Google AdMob-Werbung verfügbar ist sowie in der ONE store-Version), Messung der Werbeleistung | Bis zur Löschung des Kontos oder bis zum Ende des Auftragsverarbeitungsvertrags |
 | ONE store Co., Ltd. (ONE store-Version · Republik Korea) | ONE store-Anmeldung, Abwicklung von In-App-Käufen | Bis zur Löschung des Kontos oder bis zum Ende des Auftragsverarbeitungsvertrags |
 | Apple Inc. (wenn eine iOS-Version angeboten wird) | Apple-Anmeldung, Abwicklung von In-App-Käufen | Bis zur Löschung des Kontos oder bis zum Ende des Auftragsverarbeitungsvertrags |
+| Cloudflare, Inc. (Cloudflare Pages) | Auslieferung der Hinweisbilder beim Spielstart | Für den in der Datenschutzerklärung von Cloudflare festgelegten Zeitraum |
 
 (3) Das Unternehmen kann anonymisierte Nutzungsstatistiken und App-Bewertungen, die keine Identifizierung einzelner Personen zulassen, für Statistiken, die Verbesserung des Dienstes sowie für Werbe- und Marketingzwecke mit Dritten teilen.
 
@@ -87,6 +88,7 @@ Möchte das Unternehmen personenbezogene Daten für andere als die oben genannte
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | USA (und weitere Länder, in denen Google Rechenzentren betreibt) | Geräteinformationen, Werbe-ID, Nutzungs- und Fehleraufzeichnungen, Kaufaufzeichnungen, Konto-Kennung, Geräte-Token für Push-Benachrichtigungen (falls Sie Gerätebenachrichtigungen erlaubt haben) | Laufend während der Nutzung des Dienstes, über verschlüsselte Netzwerke | Wie in der Tabelle in Absatz (2) | Wie in der Tabelle in Absatz (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | USA und weitere Länder, in denen Unity Daten verarbeitet | Geräteinformationen, Werbe-ID, IP-Adresse, Daten zur Interaktion mit Werbung | Beim Laden und Anzeigen von Werbung, über verschlüsselte Netzwerke | Wie in der Tabelle in Absatz (2) | Wie in der Tabelle in Absatz (2) |
 | Apple Inc. (iOS-Version)<br>(https://www.apple.com/legal/privacy/contact/) | USA | Konto-Kennung, Kaufaufzeichnungen | Bei Anmeldung und Zahlung, über verschlüsselte Netzwerke | Wie in der Tabelle in Absatz (2) | Wie in der Tabelle in Absatz (2) |
+| Cloudflare, Inc. (Cloudflare Pages)<br>(https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com) | USA, Europäischer Wirtschaftsraum und weitere Länder, in denen Cloudflare tätig ist | IP-Adresse, Verbindungsinformationen | Beim Laden der Hinweisbilder zum Spielstart, über verschlüsselte Netzwerke | Wie in der Tabelle in Absatz (2) | Wie in der Tabelle in Absatz (2) |
 
 ## Artikel 7 (Speicher- und Nutzungsdauer)
 

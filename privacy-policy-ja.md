@@ -75,6 +75,7 @@ EP Games(이피게임즈、代表 오성옥、以下「当社」)は、利用者
 | Unity Technologies(Unity LevelPlay・Unity Ads・ironSource Ads) | 本サービス内のリワード広告の掲載(Google AdMob の広告がない場合および ONE store 版)、広告成果の測定 | 退会時または委託契約終了時まで |
 | ONE store 株式会社(ONE store 版・大韓民国) | ONE store ログイン連携、アプリ内決済の処理 | 退会時または委託契約終了時まで |
 | Apple Inc.(iOS 版を提供する場合) | Apple ログイン連携、アプリ内決済の処理 | 退会時または委託契約終了時まで |
+| Cloudflare, Inc.(Cloudflare Pages) | ゲーム開始時のお知らせ画像の配信 | Cloudflare のポリシーが定める期間 |
 
 ③ 当社は、個人を識別できないよう匿名化した利用統計およびアプリレビューを、統計作成、サービス改善、広告・マーケティングの目的で第三者と共有することがあります。
 
@@ -87,6 +88,7 @@ EP Games(이피게임즈、代表 오성옥、以下「当社」)は、利用者
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | 米国(および Google がデータセンターを運営する国) | 端末情報、広告識別子、利用・エラー記録、決済記録、アカウント識別子、プッシュ通知用の端末トークン(端末の通知を許可した場合) | 本サービスの利用中に随時、暗号化された通信網で送信 | 第2項の表のとおり | 第2項の表のとおり |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | 米国など Unity がデータを処理する国 | 端末情報、広告識別子、IP アドレス、広告反応情報 | 広告を読み込み表示する際、暗号化された通信網で送信 | 第2項の表のとおり | 第2項の表のとおり |
 | Apple Inc.(iOS 版)<br>(https://www.apple.com/legal/privacy/contact/) | 米国 | アカウント識別子、決済記録 | ログイン・決済時、暗号化された通信網で送信 | 第2項の表のとおり | 第2項の表のとおり |
+| Cloudflare, Inc.(Cloudflare Pages)<br>(https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com) | 米国、欧州経済領域など Cloudflare が事業を行う国 | IP アドレス、接続情報 | ゲーム開始時にお知らせ画像を読み込む際、暗号化された通信網で送信 | 第2項の表のとおり | 第2項の表のとおり |
 
 ## 第7条(個人情報の保有および利用期間)
 

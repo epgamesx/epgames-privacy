@@ -75,6 +75,7 @@ EP Games（이피게임즈，代表 오성옥，以下简称“本公司”）�
 | Unity Technologies（Unity LevelPlay·Unity Ads·ironSource Ads） | 在本服务内展示激励广告（无 Google AdMob 广告时及 ONE store 版）、衡量广告效果 | 至注销账号或委托合同终止时 |
 | ONE store 株式会社（ONE store 版·大韩民国） | 关联 ONE store 登录、处理应用内支付 | 至注销账号或委托合同终止时 |
 | Apple Inc.（提供 iOS 版时） | 关联 Apple 登录、处理应用内支付 | 至注销账号或委托合同终止时 |
+| Cloudflare, Inc.（Cloudflare Pages） | 传送游戏启动时的公告图片 | Cloudflare 政策规定的期限 |
 
 ③ 本公司可将经匿名化处理、无法识别个人的使用统计及应用评价，出于统计、服务改进、广告·营销目的与第三方共享。
 
@@ -87,6 +88,7 @@ EP Games（이피게임즈，代表 오성옥，以下简称“本公司”）�
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | 美国（及 Google 运营数据中心的国家） | 设备信息、广告标识符、使用·错误记录、支付记录、账号标识符、用于推送通知的设备令牌（允许设备通知时） | 使用本服务期间随时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | 美国等 Unity 处理数据的国家 | 设备信息、广告标识符、IP 地址、广告互动信息 | 加载和展示广告时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
 | Apple Inc.（iOS 版）<br>(https://www.apple.com/legal/privacy/contact/) | 美国 | 账号标识符、支付记录 | 登录·支付时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
+| Cloudflare, Inc.（Cloudflare Pages）<br>(https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com) | 美国、欧洲经济区及 Cloudflare 开展业务的其他国家 | IP 地址、连接信息 | 游戏启动加载公告图片时，通过加密网络传输 | 同第2款表格 | 同第2款表格 |
 
 ## 第7条（个人信息的保存及使用期限）
 

@@ -75,6 +75,7 @@ Nếu Công ty muốn sử dụng dữ liệu cá nhân ngoài các mục đích
 | Unity Technologies (Unity LevelPlay · Unity Ads · ironSource Ads) | Hiển thị quảng cáo có thưởng trong Dịch vụ (khi không có quảng cáo Google AdMob và trên bản ONE store), đo lường hiệu quả quảng cáo | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
 | ONE store Co., Ltd. (bản ONE store · Đại Hàn Dân Quốc) | Liên kết đăng nhập ONE store, xử lý thanh toán trong ứng dụng | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
 | Apple Inc. (khi cung cấp bản iOS) | Liên kết đăng nhập Apple, xử lý thanh toán trong ứng dụng | Đến khi xóa tài khoản hoặc khi hợp đồng ủy thác kết thúc |
+| Cloudflare, Inc. (Cloudflare Pages) | Truyền hình ảnh thông báo khi bắt đầu trò chơi | Trong thời hạn do chính sách của Cloudflare quy định |
 
 (3) Công ty có thể chia sẻ số liệu thống kê sử dụng và đánh giá ứng dụng đã được ẩn danh hóa, không thể nhận diện cá nhân, với bên thứ ba cho mục đích lập thống kê, cải thiện dịch vụ, quảng cáo · tiếp thị.
 
@@ -87,6 +88,7 @@ Nếu Công ty muốn sử dụng dữ liệu cá nhân ngoài các mục đích
 | Google LLC<br>(https://support.google.com/policies/contact/general_privacy_form) | Hoa Kỳ (và các quốc gia nơi Google vận hành trung tâm dữ liệu) | Thông tin thiết bị, mã định danh quảng cáo, lịch sử sử dụng · lỗi, lịch sử thanh toán, mã định danh tài khoản, mã thông báo thiết bị (token) dùng cho thông báo đẩy (nếu bạn cho phép thông báo trên thiết bị) | Thường xuyên trong khi sử dụng Dịch vụ, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
 | Unity Technologies<br>(https://unity.com/legal/privacy-policy · privacy@unity3d.com) | Hoa Kỳ và các quốc gia khác nơi Unity xử lý dữ liệu | Thông tin thiết bị, mã định danh quảng cáo, địa chỉ IP, thông tin phản hồi quảng cáo | Khi tải và hiển thị quảng cáo, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
 | Apple Inc. (bản iOS)<br>(https://www.apple.com/legal/privacy/contact/) | Hoa Kỳ | Mã định danh tài khoản, lịch sử thanh toán | Khi đăng nhập · thanh toán, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
+| Cloudflare, Inc. (Cloudflare Pages)<br>(https://www.cloudflare.com/privacypolicy/ · privacyquestions@cloudflare.com) | Hoa Kỳ, Khu vực Kinh tế châu Âu và các quốc gia khác nơi Cloudflare hoạt động | Địa chỉ IP, thông tin kết nối | Khi tải hình ảnh thông báo lúc bắt đầu trò chơi, truyền qua mạng được mã hóa | Như bảng tại khoản (2) | Như bảng tại khoản (2) |
 
 ## Điều 7 (Thời hạn lưu giữ và sử dụng dữ liệu cá nhân)
 
