@@ -48,7 +48,7 @@ Ao entrar em contato, informe seu apelido, seu **ID do Jogador** (copie em "Ajus
 
 ### Quero continuar meu progresso ou transferi-lo para outro aparelho
 
-Se você começou como convidado, vincule uma conta Google em **"Ajustes → Conta → Vincular Conta"**. No aparelho novo, toque em **"Iniciar sessão com o Google"** na tela de login e use a mesma conta Google para continuar. Não é possível usar uma conta Google já vinculada a outra conta do jogo.
+Se você começou com "Entrar sem Conta", vincule uma conta Google em **"Ajustes → Conta → Vincular Conta"**. No aparelho novo, toque em **"Iniciar sessão com o Google"** na tela de login e use a mesma conta Google para continuar. Não é possível usar uma conta Google já vinculada a outra conta do jogo.
 
 ### Paguei, mas não vejo o item
 

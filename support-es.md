@@ -48,7 +48,7 @@ Cuando nos escribas, incluye tu apodo, tu **ID de jugador** (puedes copiarlo en 
 
 ### Quiero continuar mi progreso o pasarlo a otro dispositivo
 
-Si empezaste como invitado, vincula una cuenta de Google en **«Ajustes → Cuenta → Vincular cuenta»**. En el dispositivo nuevo, pulsa **«Iniciar sesión con Google»** en la pantalla de inicio de sesión y usa la misma cuenta de Google para continuar. No se puede usar una cuenta de Google que ya esté vinculada a otra cuenta del juego.
+Si empezaste con «Entrar sin cuenta», vincula una cuenta de Google en **«Ajustes → Cuenta → Vincular cuenta»**. En el dispositivo nuevo, pulsa **«Iniciar sesión con Google»** en la pantalla de inicio de sesión y usa la misma cuenta de Google para continuar. No se puede usar una cuenta de Google que ya esté vinculada a otra cuenta del juego.
 
 ### He pagado, pero no veo mi artículo
 
@@ -82,7 +82,7 @@ La ventana **«Cuenta restringida»** que aparece al iniciar sesión muestra el 
 
 ### Quiero eliminar mi cuenta
 
-Solicítalo en **«Ajustes → Cuenta → Eliminar cuenta»**. Si vuelves a iniciar sesión con la misma cuenta dentro de los 7 días siguientes, la solicitud se cancela; pasados 7 días, la cuenta se elimina y no se puede recuperar. Más información en [Eliminación de la cuenta](account-deletion).
+Solicítalo en **«Ajustes → Cuenta → Borrar cuenta»**. Si vuelves a iniciar sesión con la misma cuenta dentro de los 7 días siguientes, la solicitud se cancela; pasados 7 días, la cuenta se elimina y no se puede recuperar. Más información en [Eliminación de la cuenta](account-deletion).
 
 ## Términos · Privacidad
 

@@ -7,7 +7,7 @@
 ### 게임 안에서 삭제하기
 
 1. 게임을 실행하고 **설정 → 계정**으로 이동합니다.
-2. **회원 탈퇴**를 누르고 안내를 확인한 뒤 탈퇴를 신청합니다.
+2. **회원탈퇴**를 누르고 안내를 확인한 뒤 탈퇴를 신청합니다.
 3. 신청한 날부터 7일이 지나면 계정과 게임 데이터가 삭제됩니다. 7일 안에 같은 계정으로 다시 로그인하면 신청이 취소됩니다.
 
 ### 게임을 실행할 수 없을 때
@@ -35,7 +35,7 @@
 ### Delete your account in the game
 
 1. Open the game and go to **Settings → Account**.
-2. Tap **Delete Account**, read the notice and confirm.
+2. Tap **Delete** next to **Delete Account**, read the notice and confirm.
 3. Your account and game data are deleted 7 days after the request. Logging in to the same account within 7 days cancels the request.
 
 ### If you cannot open the game

@@ -79,7 +79,7 @@ Chính sách vận hành này quy định cách EP Games (이피게임즈, sau �
 
 ### 3. Kim cương phải trả
 
-- Kim cương phải trả chỉ được tính bằng kim cương. Nếu đã dùng vật phẩm không phải kim cương, giá trị của chúng được quy đổi ra kim cương (phần thưởng nhận từ Pass tuân theo mục 2 ở trên).
+- Kim cương phải trả (trong trò chơi hiển thị là "KC phải trả") chỉ được tính bằng kim cương. Nếu đã dùng vật phẩm không phải kim cương, giá trị của chúng được quy đổi ra kim cương (phần thưởng nhận từ Pass tuân theo mục 2 ở trên).
 - Cơ sở tính: tính dựa trên giá của sản phẩm đó, và Kim cương phải trả phát sinh từ một lần thanh toán không vượt quá giá của sản phẩm đó.
 - Cách trả lại: kim cương nhận được trong trò chơi · mua sản phẩm kim cương · quản trị viên điều chỉnh (nếu xử lý nhầm).
 - Dù có Kim cương phải trả, bạn vẫn có thể dùng số kim cương đang có. Kim cương mới nhận được sẽ được dùng để trả trước.

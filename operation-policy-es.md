@@ -13,9 +13,9 @@ Esta política de funcionamiento establece, conforme al artículo 4 de los [Tér
 ## Capítulo 2. Cuenta
 
 - Solo tú puedes usar tu cuenta. No puedes permitir que otra persona la use, ni cederla ni prestarla (Términos, artículo 7, apartado (1)).
-- Si empezaste como invitado, puedes vincular tu cuenta a una cuenta de Google en el juego, en "Ajustes → Cuenta". Una vez vinculada, podrás seguir jugando aunque cambies de dispositivo, por lo que te recomendamos vincularla. No se puede usar una cuenta de Google que ya esté vinculada a otra cuenta del juego.
+- Si empezaste con "Entrar sin cuenta", puedes vincular tu cuenta a una cuenta de Google en el juego, en "Ajustes → Cuenta". Una vez vinculada, podrás seguir jugando aunque cambies de dispositivo, por lo que te recomendamos vincularla. No se puede usar una cuenta de Google que ya esté vinculada a otra cuenta del juego.
 - Si descubres que te han robado la cuenta, avísanos de inmediato en el correo del capítulo 9 (Términos, artículo 7, apartado (2)).
-- Para eliminar tu cuenta, solicítalo en el juego, en "Ajustes → Cuenta → Eliminar cuenta". Si vuelves a iniciar sesión con la misma cuenta dentro de los 7 días siguientes a la solicitud, esta se cancela; pasados 7 días, la cuenta se elimina y no se puede recuperar. Más información en [Eliminación de la cuenta](account-deletion).
+- Para eliminar tu cuenta, solicítalo en el juego, en "Ajustes → Cuenta → Borrar cuenta". Si vuelves a iniciar sesión con la misma cuenta dentro de los 7 días siguientes a la solicitud, esta se cancela; pasados 7 días, la cuenta se elimina y no se puede recuperar. Más información en [Eliminación de la cuenta](account-deletion).
 
 ## Capítulo 3. Apodos y textos de gremio
 

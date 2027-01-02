@@ -70,7 +70,7 @@ Nach einer Erstattung werden die Artikel aus dieser Zahlung im Spiel zurückgeno
 
 ### Wo gebe ich einen Gutschein ein?
 
-Gib den Code unter **„Optionen → Konto → Coupon eingeben“** ein, und die Belohnung wird an dein **„Postfach“** gesendet. Abgelaufene oder bereits verwendete Gutscheine können nicht verwendet werden.
+Gib den Code unter **„Optionen → Konto → Gutschein einlösen“** ein, und die Belohnung wird an dein **„Postfach“** gesendet. Abgelaufene oder bereits verwendete Gutscheine können nicht verwendet werden.
 
 ### Wie melde oder blockiere ich Spieler oder Gilden?
 

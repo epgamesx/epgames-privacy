@@ -72,7 +72,7 @@ Kebijakan operasional ini menetapkan, berdasarkan Pasal 4 [Ketentuan Layanan](te
 - Berlian: yang tersisa ditarik kembali → kekurangannya menjadi Berlian Kembali.
 - Isi paket (Token Panggil, plakat, tiket masuk, dan sebagainya): jumlah yang tersisa ditarik kembali → bagian yang sudah dipakai dihitung dalam berlian dan menjadi Berlian Kembali.
 - Pahlawan dan peliharaan yang diperoleh dari pemanggilan: tetap dipertahankan → nilai Token Panggil atau plakat yang dipakai menjadi Berlian Kembali.
-- Pahlawan dan peliharaan yang diberikan langsung · kapasitas tas: tetap dipertahankan → nilainya menjadi Berlian Kembali.
+- Pahlawan dan peliharaan yang diberikan langsung · kapasitas Buntelan: tetap dipertahankan → nilainya menjadi Berlian Kembali.
 - Hapus Iklan: hak berakhir (iklan muncul lagi, dan kebangkitan otomatis yang diberikan bersamanya juga dimatikan) · tidak ada Berlian Kembali.
 - Pass: jalur berbayar terkunci kembali. Dari hadiah berbayar yang sudah diterima, berlian ditarik kembali dan kekurangannya menjadi Berlian Kembali. Hadiah selain berlian hanya ditarik kembali sebanyak yang tersisa, dan kekurangannya tidak menjadi Berlian Kembali. Hadiah yang sulit dibatalkan tetap dipertahankan.
 - Paket Bulanan Berlian: pemberian untuk hari yang tersisa dihentikan. Berlian yang langsung diterima saat pembelian ditangani seperti "Berlian" di atas, dan berlian yang diterima setiap hari menjadi Berlian Kembali sebanyak yang sudah diterima. Tiket masuk yang diterima setiap hari hanya ditarik kembali sebanyak yang tersisa.

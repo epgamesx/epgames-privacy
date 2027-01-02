@@ -13,7 +13,7 @@ Esta política de operação define, conforme o artigo 4 dos [Termos de Uso](ter
 ## Capítulo 2. Conta
 
 - Só você pode usar a sua conta. Não é permitido deixar outra pessoa usá-la, nem cedê-la ou emprestá-la (Termos, artigo 7, parágrafo (1)).
-- Se você começou como convidado, pode vincular sua conta a uma conta Google no jogo, em "Ajustes → Conta". Depois de vincular, você pode continuar jogando mesmo que troque de aparelho; por isso, recomendamos fazer a vinculação. Não é possível usar uma conta Google já vinculada a outra conta do jogo.
+- Se você começou com "Entrar sem Conta", pode vincular sua conta a uma conta Google no jogo, em "Ajustes → Conta". Depois de vincular, você pode continuar jogando mesmo que troque de aparelho; por isso, recomendamos fazer a vinculação. Não é possível usar uma conta Google já vinculada a outra conta do jogo.
 - Se descobrir que sua conta foi roubada, avise-nos imediatamente pelo e-mail do capítulo 9 (Termos, artigo 7, parágrafo (2)).
 - Para excluir sua conta, faça a solicitação no jogo, em "Ajustes → Conta → Excluir Conta". Se você entrar de novo com a mesma conta em até 7 dias após a solicitação, ela será cancelada; passados 7 dias, a conta será excluída e não poderá ser recuperada. Saiba mais em [Exclusão de conta](account-deletion).
 
